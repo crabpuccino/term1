@@ -4300,6 +4300,2412 @@ export const data_tw_final = [
     ]
 ];
 
+export const data_tw_g1 = [
+    [
+        "According to the course overview, technical writing is primarily used by engineers for all of the following EXCEPT:",
+        "Writing graduation project theses and laboratory reports",
+        "Writing imaginative fiction and poetry for relaxation",
+        "Preparing proposals, progress reports, and feasibility studies",
+        "Writing CVs, cover letters, memos, and work emails",
+        "",
+        "2",
+        "Creative writing is intended for fun, relaxation, and imagination, whereas engineering technical writing covers reports, theses, CVs, memos, proposals, and feasibility studies."
+    ],
+    [
+        "Which of the following is a characteristic of creative writing rather than technical writing?",
+        "Objective and precise language",
+        "Clearly defined terminology",
+        "Emotional and imaginative expression",
+        "Lack of emotional impact",
+        "",
+        "3",
+        "Creative writing is emotional, imaginative, and aimed at fun and relaxation; technical writing is objective, precise, and lacks emotional impact."
+    ],
+    [
+        "Defining time as 'a river flowing from nowhere through which everything and everyone move forward to meet their fate' is an example of:",
+        "Technical writing",
+        "Creative writing",
+        "Abstract classification",
+        "Process description",
+        "",
+        "2",
+        "Using rich imagery and metaphors ('a river flowing from nowhere') is characteristic of creative writing rather than technical writing."
+    ],
+    [
+        "In linguistic terms, technical writing displays a relatively low level of abstraction.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "1",
+        "True. Technical writing uses concrete, specific, and low-abstraction terms to ensure precision and clarity."
+    ],
+    [
+        "In the Ladder of Abstraction for a resistor, which of the following is at the lowest (most specific) level of abstraction?",
+        "Electrical device",
+        "Circuit component",
+        "Resistor",
+        "1k Ohm, one-Watt carbon resistor",
+        "",
+        "4",
+        "Moving down the Ladder of Abstraction increases specificity; '1k Ohm, one-Watt carbon resistor' is the most specific level."
+    ],
+    [
+        "As a technical writer moves UP the Ladder of Abstraction, the definition becomes:",
+        "More precise and clearer",
+        "More detailed and technical",
+        "Less precise and increasingly vague",
+        "More objective and quantitative",
+        "",
+        "3",
+        "Moving up the Ladder of Abstraction replaces specific terms with broader categories, making the definition less precise and more vague."
+    ],
+    [
+        "The primary goal of technical writing is to:",
+        "Employ powerful metaphors and rich imagery",
+        "Communicate complex information clearly and precisely for the audience and purpose",
+        "Entertain the reader with persuasive storytelling",
+        "Use the highest level of abstraction possible",
+        "",
+        "2",
+        "Clarity and precision for the specific audience and purpose are the foremost goals of technical writing."
+    ],
+    [
+        "A technical writer should provide the exact same level of detail and terminology regardless of the audience's knowledge or specialization.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "2",
+        "False. Technical writing must be tailored to the reader's knowledge, skill level, and specialization."
+    ],
+    [
+        "Which of the following is NOT one of the reasons technical reports are written?",
+        "To let other engineers know the results of an experiment",
+        "To leave a record of work done so others may continue it",
+        "To satisfy legal requirements such as contracts",
+        "To substitute personal opinions for experimental data",
+        "",
+        "4",
+        "Technical reports share experimental results, preserve work records, and meet legal requirements—never to substitute opinion for data."
+    ],
+    [
+        "Technical writing includes recording engineering material using equations, graphs, charts, tables, spreadsheets, or citations in either paper or electronic form.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "1",
+        "True. Both paper and electronic technical documents rely on equations, visuals, tables, spreadsheets, and citations."
+    ],
+    [
+        "Ethics in technical writing is best defined as:",
+        "A set of rules and standards for using communication skills and resources with the intention of doing good",
+        "A method for making technical documents more visually entertaining",
+        "A legal requirement only for government contracts",
+        "A way to avoid using references in long reports",
+        "",
+        "1",
+        "Ethics involves rules and standards for using communication skills and resources responsibly with the intention of doing good."
+    ],
+    [
+        "Which of the following must a technical writer NEVER do?",
+        "Be accurate and truthful with data",
+        "Honor agreed submission obligations",
+        "Substitute speculation for facts or lie with statistics",
+        "Give proper credit to the ideas of others",
+        "",
+        "3",
+        "A technical writer must never substitute speculation for facts, hide truth with ambiguity, violate copyright, or lie with statistics."
+    ],
+    [
+        "Taking the exact wording of another author without quotation marks and without changing it is called:",
+        "Poor paraphrasing",
+        "Word-for-word plagiarism",
+        "Segmented publication",
+        "Redundant publication",
+        "",
+        "2",
+        "Word-for-word plagiarism occurs when exact wording is copied from another author without proper quotation/credit."
+    ],
+    [
+        "When a writer changes only a few words of a source passage while keeping the author's original sentence structure and chunks of text, this is known as:",
+        "Common knowledge",
+        "Poor paraphrasing plagiarism",
+        "Redundant publication",
+        "Proper summarization",
+        "",
+        "2",
+        "Changing only minor words without fully rewriting the idea in your own words and structure is poor paraphrasing plagiarism."
+    ],
+    [
+        "If a writer paraphrases an author's passage completely in their own words but fails to give credit to the original author for the idea, this is:",
+        "Acceptable academic practice",
+        "Word-for-word plagiarism",
+        "Lack of citation plagiarism",
+        "Dual publication",
+        "",
+        "3",
+        "Even a completely rewritten paraphrase still uses another author's idea and requires a citation; omitting it is lack-of-citation plagiarism."
+    ],
+    [
+        "Submitting the exact same research paper to two different courses without the professors' permission is an example of:",
+        "Self-plagiarism",
+        "Dual copyright",
+        "Common knowledge",
+        "Proper citation",
+        "",
+        "1",
+        "Self-plagiarism occurs when a writer reuses their own previously submitted or published work for a new grade/project without disclosure."
+    ],
+    [
+        "Which type of self-plagiarism involves slicing a single dataset into multiple separate publications?",
+        "Dual/Duplicate publication",
+        "Redundant (Augmented) publication",
+        "Segmented publication",
+        "Text recycling",
+        "",
+        "3",
+        "Segmented publication ('salami slicing') divides one dataset into smaller pieces to produce multiple publications."
+    ],
+    [
+        "Reanalyzing a previously published dataset and publishing it as a new paper is referred to as:",
+        "Segmented publication",
+        "Redundant (Augmented) publication",
+        "Poor paraphrasing",
+        "Lack of citation",
+        "",
+        "2",
+        "Redundant or augmented publication involves reanalyzing a previously published dataset with little genuinely new research."
+    ],
+    [
+        "Information found on the internet is automatically considered common knowledge and does not need to be cited.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "2",
+        "False. Material from the internet is NOT common knowledge unless it is genuinely widely known, undisputed fact."
+    ],
+    [
+        "Which of the following practices is NOT plagiarism?",
+        "Copying an online article without listing the URL",
+        "Offering a good paraphrase in your own words along with a citation to the original author",
+        "Turning in a friend's homework sheet as your own",
+        "Cloning text from your previous paper without referencing it",
+        "",
+        "2",
+        "A well-written paraphrase or summary accompanied by a proper citation is ethical and not plagiarism."
+    ],
+    [
+        "The standard formula for writing a formal technical definition is:",
+        "Term = Extension + Example",
+        "Term = Classification + Differentiation",
+        "Term = Qualifier + Conclusion",
+        "Term = Abstraction + Citation",
+        "",
+        "2",
+        "A formal technical definition places the term into a general category (classification) and then distinguishes it (differentiation)."
+    ],
+    [
+        "When a technical term has more than one meaning depending on the context, you should add a ______ at the start of the definition.",
+        "Conclusion",
+        "Qualifier",
+        "Visual aid",
+        "Bibliography",
+        "",
+        "2",
+        "A qualifier (e.g., 'In flying,' 'In driving,' 'In farming,') supplies the necessary context before the definition statement."
+    ],
+    [
+        "Consider: 'In flying, a stall is a flight condition in which the lift produced is less than the weight of the airplane.' The phrase 'In flying' is the:",
+        "Term",
+        "Classification",
+        "Differentiation",
+        "Qualifier",
+        "",
+        "4",
+        "The introductory phrase 'In flying' specifies the context, making it the qualifier."
+    ],
+    [
+        "In defining a '10kΩ, 1-watt carbon resistor' as 'an electrical device that impedes the flow of electric current,' the main flaw is that the classification 'electrical device' is:",
+        "Too narrow",
+        "Too general",
+        "A qualifier",
+        "An extension",
+        "",
+        "2",
+        "'Electrical device' is too broad/general; a better classification from the Abstraction Ladder is 'circuit component.'"
+    ],
+    [
+        "Which part of a technical definition narrows the meaning of the term to just one possibility within its class?",
+        "Classification",
+        "Differentiation",
+        "Qualifier",
+        "Extension",
+        "",
+        "2",
+        "Differentiation distinguishes the defined term from all other members within the same general classification."
+    ],
+    [
+        "A writer should avoid defining a technical term using other unexplained technical terms that the target audience may not understand.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "1",
+        "True. Never define a term using jargon or concepts that also require definition for your audience."
+    ],
+    [
+        "For a non-technical audience, the definition of zeolite resin in water softening should avoid unexplained jargon such as 'ions' and 'ionic exchange.'",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "1",
+        "True. For non-technical readers, simplify to clear everyday terms (e.g., 'a special material that releases sodium while absorbing calcium and magnesium')."
+    ],
+    [
+        "What is the most common way to clarify a technical definition when a simple sentence is not sufficient for the reader's skill level?",
+        "Removing the classification",
+        "Adding extensions after the core definition",
+        "Using creative metaphors",
+        "Increasing the level of abstraction",
+        "",
+        "2",
+        "Extensions follow the formal definition sentence to provide further clarification such as examples, etymology, process, or comparison."
+    ],
+    [
+        "Technical definitions are only used after a product has been developed and released to the market.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "2",
+        "False. Technical definitions are used before development (proposals/planning), during development (progress reports), and after (marketing/support)."
+    ],
+    [
+        "Which tool from Lecture 1 can help a technical writer determine the most appropriate classification (class) for a term?",
+        "The Ladder of Abstraction",
+        "The Feasibility Matrix",
+        "The Progress Milestone Chart",
+        "The Resume Header",
+        "",
+        "1",
+        "The Ladder of Abstraction helps locate a general category that is neither too broad nor too narrow."
+    ],
+    [
+        "In its purest form, a laboratory report is a research-oriented document that starts with a ______ to be tested under controlled conditions.",
+        "Marketing strategy",
+        "Hypothesis or theory",
+        "Resume objective",
+        "Cost volume",
+        "",
+        "2",
+        "Laboratory reports test a hypothesis or theory under controlled conditions and document the design, variables, and results."
+    ],
+    [
+        "A Pre-Laboratory report is prepared:",
+        "After completing the lab experiment",
+        "Prior to conducting the laboratory experiment",
+        "Only when an experiment fails",
+        "As an appendix to a proposal",
+        "",
+        "2",
+        "A pre-lab report is prepared before the experiment and includes objectives, equipment, procedures, safety hazards, theory, and blank data sheets."
+    ],
+    [
+        "Which of the following is included in a Pre-Laboratory report?",
+        "Emergency shut-down procedure and blank data sheets",
+        "Final experimental graphs and error discussion",
+        "Conclusions rejecting the hypothesis",
+        "Investor payment milestones",
+        "",
+        "1",
+        "Pre-lab reports include start-up, operating, shutdown, and emergency shut-down procedures, safety hazards, theoretical analysis, and blank data sheets."
+    ],
+    [
+        "When writing the experimental procedure in a laboratory report, which tense and point of view should be used?",
+        "Present tense, first person ('I', 'we')",
+        "Future tense, second person ('you')",
+        "Past tense, third person (avoiding 'I' or 'we')",
+        "Past tense, first person ('we conducted')",
+        "",
+        "3",
+        "Use past tense because the experiment has already been conducted, and third person to maintain scientific objectivity."
+    ],
+    [
+        "Which sentence follows proper laboratory report style?",
+        "'I boiled 50 mL of water for 10 minutes.'",
+        "'We conducted an experiment showing ideal gas behavior.'",
+        "'50 mL of water was boiled for 10 minutes.'",
+        "'You should boil 50 mL of water for 10 minutes.'",
+        "",
+        "3",
+        "Passive/third-person past tense ('50 mL of water was boiled for 10 minutes') avoids 'I' and 'we' and matches standard lab report style."
+    ],
+    [
+        "In the standard 7-part structure of a laboratory report, where do you list everything needed to complete the experiment and any deviations from the procedure?",
+        "Title page",
+        "Introduction",
+        "Materials and Procedure",
+        "Data",
+        "",
+        "3",
+        "The Materials and Procedure section lists required equipment/supplies, documents deviations, and describes the procedure in paragraph style."
+    ],
+    [
+        "How should the Data section of a laboratory report present information?",
+        "Only quantitative numerical tables",
+        "Only qualitative written observations",
+        "Both quantitative data in charts/tables and qualitative data as sentences/drawings",
+        "Only theoretical equations without measured values",
+        "",
+        "3",
+        "The Data section combines quantitative (numerical) data in charts/tables with qualitative (non-numerical) observations in sentences or drawings."
+    ],
+    [
+        "Which section of a laboratory report includes calculations, graphs, answers to lab-procedure questions, and possible sources of error?",
+        "Title page",
+        "Introduction",
+        "Analysis and Discussion",
+        "References",
+        "",
+        "3",
+        "Analysis and Discussion contains calculations, graphs, interpretation of results, answers to procedure questions, and sources of error."
+    ],
+    [
+        "The Conclusions section of a laboratory report should state whether the hypothesis was supported or rejected and suggest realistic improvements to reduce errors.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "1",
+        "True. Conclusions summarize results, address the hypothesis, discuss errors, and suggest realistic improvements."
+    ],
+    [
+        "In a laboratory report, the Materials and Procedure section must be written in bullet points only and should omit minor deviations.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "2",
+        "False. The procedure must be written in paragraph style with enough detail to duplicate the experiment, and any deviations must be documented."
+    ],
+    [
+        "Mechanism descriptions are precise representations of:",
+        "Abstract conceptual workflows over time",
+        "Material devices with two or more parts that function together",
+        "Monthly project budget updates",
+        "Scholarly literature reviews",
+        "",
+        "2",
+        "A mechanism is a material device with two or more parts working together to perform a function."
+    ],
+    [
+        "The primary focus in writing a mechanism description is on the device's:",
+        "Historical origin only",
+        "Physical characteristics and attributes (size, shape, color, finish, texture, material)",
+        "Market price and sales projections",
+        "Chronological events during a chemical reaction",
+        "",
+        "2",
+        "Mechanism descriptions center on physical attributes of the device and its parts, plus how they function together."
+    ],
+    [
+        "What are the three main structural sections of a mechanism description?",
+        "Abstract, Methodology, Appendix",
+        "Introduction, Discussion, Conclusions",
+        "Title page, Budget, References",
+        "Purpose, Criteria, Recommendation",
+        "",
+        "2",
+        "A mechanism description consists of Introduction, Discussion, and Conclusions."
+    ],
+    [
+        "In the Introduction of a mechanism description, the writer should do all of the following EXCEPT:",
+        "Define the mechanism with a technical definition",
+        "Describe the mechanism's overall function and appearance",
+        "List the mechanism's parts in the order they will be discussed",
+        "Provide a detailed forecast for project completion dates",
+        "",
+        "4",
+        "Project completion forecasts belong in progress reports, not mechanism descriptions."
+    ],
+    [
+        "Listing a mechanism's parts 'from left to right,' 'top to bottom,' 'inside out,' or 'outside in' is called:",
+        "Functional order",
+        "Spatial order",
+        "Alphabetical order",
+        "Chronological order",
+        "",
+        "2",
+        "Spatial order arranges parts physically in space (left-to-right, top-to-bottom, inside-out, or outside-in)."
+    ],
+    [
+        "Ordering a mechanism's parts in terms of how they interact and operate with one another is called:",
+        "Spatial order",
+        "Functional order",
+        "Random order",
+        "Abstract order",
+        "",
+        "2",
+        "Functional order lists parts according to how they work together functionally."
+    ],
+    [
+        "Which rule applies to using visuals in a mechanism description?",
+        "Use visuals with the maximum possible complexity",
+        "Place visuals without writing anything about them in the text",
+        "Refer to each visual in the text before it actually appears",
+        "Use the same single sequence number for both tables and figures",
+        "",
+        "3",
+        "Always introduce/refer to a visual in the text before it appears, and never include a visual without discussing it."
+    ],
+    [
+        "In compound visual numbering for a technical report, what does 'Fig. 4.1' indicate?",
+        "Figure 1 on page 4",
+        "The 1st figure in Chapter 4",
+        "The 4th figure in Section 1",
+        "A figure requiring 4 references",
+        "",
+        "2",
+        "In compound numbering (e.g., Fig. 4.1), the first number is the chapter (4) and the second is the figure's sequence number within that chapter (1)."
+    ],
+    [
+        "In a technical report, figures, tables, equations, and photographs should each run their own separate sets of sequence numbers.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "1",
+        "True. Each category of visual (figures, tables, equations, photographs) maintains its own separate numbering sequence."
+    ],
+    [
+        "In the Conclusions section of a mechanism description, the writer should briefly summarize the mechanism's function, relist the described parts, and give a sense of finality.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "1",
+        "True. The conclusion summarizes function, relists parts, and provides a clear closing sentence signaling completeness."
+    ],
+    [
+        "How do process descriptions compare to mechanism descriptions?",
+        "They differ in organizational structure and share identical content",
+        "They share a similar organizational structure but differ in content",
+        "They share neither structure nor content",
+        "They are completely identical terms",
+        "",
+        "2",
+        "Both use Introduction, Discussion, and Conclusions, but mechanism descriptions cover physical attributes while process descriptions cover sequential steps over time."
+    ],
+    [
+        "Whereas a mechanism description focuses on an object in space, a process description examines:",
+        "A budget over a fiscal year",
+        "An event occurring over time",
+        "A static photograph without motion",
+        "An applicant's career qualifications",
+        "",
+        "2",
+        "Process descriptions portray events occurring over time through a series of stages leading to an outcome."
+    ],
+    [
+        "Using a car's four-cycle internal combustion engine as an example, focusing on the intake stroke, compression stroke, ignition, and exhaust is a:",
+        "Mechanism description",
+        "Process description",
+        "Feasibility study",
+        "Progress report",
+        "",
+        "2",
+        "Focus on operational steps (intake, compression, ignition, exhaust) is a process description; focus on pistons/cylinders/valves is a mechanism description."
+    ],
+    [
+        "A process description that explains the steps of a process without involving a physical mechanism is called a:",
+        "Spatial description",
+        "Conceptual process description",
+        "Static mechanism description",
+        "Hardware specification",
+        "",
+        "2",
+        "Conceptual process descriptions explain abstract or logical steps (such as an algorithm or workflow) that do not involve a physical mechanism."
+    ],
+    [
+        "In the Discussion section of a process description of a mechanism in operation, what should follow each step's definition and description?",
+        "A transition statement linking it to the next step",
+        "A completely unrelated mechanism definition",
+        "A bibliography of all web sources",
+        "A cost volume breakdown",
+        "",
+        "1",
+        "Each step in the Discussion includes a transition statement showing the relationship between that step and the next step."
+    ],
+    [
+        "In the final step of a process description, a transition statement is omitted UNLESS:",
+        "The report exceeds 10 pages",
+        "The process cycles back to the first or a subsequent step",
+        "The audience consists of experts",
+        "A table is included",
+        "",
+        "2",
+        "The final step only needs a transition if the process is cyclical and loops back to an earlier step."
+    ],
+    [
+        "What distinguishes visuals in a process description from visuals in a mechanism description?",
+        "Process visuals must be completely blank",
+        "Process visuals show movement through space and time (often using arrows)",
+        "Process visuals should never be referenced in the text",
+        "Process visuals cannot use sequence numbers",
+        "",
+        "2",
+        "Process visuals often depict movement through space and time—commonly using well-placed arrows—rather than purely static slices of time."
+    ],
+    [
+        "In a conceptual process description's Discussion section, instead of describing equipment and materials, the writer describes:",
+        "Color, finish, and texture",
+        "Function and purpose",
+        "Supplier pricing and warranties",
+        "Resume accomplishments",
+        "",
+        "2",
+        "Conceptual process descriptions focus on the function and purpose of each step rather than physical equipment and materials."
+    ],
+    [
+        "In the Air Conditioner process description example, the four major steps listed in the Introduction are compression, condensation, expansion, and evaporation.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "1",
+        "True. Those are the four sequential steps listed in the Introduction of the air conditioner operation example."
+    ],
+    [
+        "The Conclusions section of a conceptual process description is written differently from that of a mechanism-in-operation process description.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "2",
+        "False. Both briefly summarize the process and major steps and provide a sense of finality."
+    ],
+    [
+        "A proposal is best defined as a specialized technical business document that:",
+        "Reports the final results of a completed lab experiment",
+        "Offers persuasive solutions to problems and usually requests support (money)",
+        "Lists an individual's education and employment history",
+        "Summarizes an existing published scientific journal article",
+        "",
+        "2",
+        "Proposals are persuasive documents proposing viable solutions to problems and requesting support/funding to implement them."
+    ],
+    [
+        "Which three core tasks must every effective proposal accomplish?",
+        "Describe the problem, offer a viable solution, and show effective implementation",
+        "List references, insert a cover letter, and avoid costs",
+        "Define terms, draw a flowchart, and write an abstract",
+        "Summarize past grades, state career goals, and list hobbies",
+        "",
+        "1",
+        "A proposal must: (1) describe the problem, (2) offer a viable solution, and (3) show how it will be effectively implemented."
+    ],
+    [
+        "One of the best ways to demonstrate in a proposal that you actually have the ability to implement your solution is by highlighting:",
+        "Creative metaphors",
+        "Successful prior performance",
+        "Personal opinions",
+        "High abstraction levels",
+        "",
+        "2",
+        "Prior performance proves the proposer has the skills, credibility, and resources to deliver on the proposed solution."
+    ],
+    [
+        "Formal proposals are typically large, comprehensive documents produced by a team of experts in response to a:",
+        "Pre-lab assignment",
+        "Request for Proposal (RFP)",
+        "Resume objective statement",
+        "Progress payment receipt",
+        "",
+        "2",
+        "Formal proposals are prepared in response to a formal Request for Proposal (RFP)."
+    ],
+    [
+        "Which volume of a formal proposal is often the only part senior readers look at and is typically written by senior decision makers such as a vice president?",
+        "Cost volume",
+        "Resource volume",
+        "Executive Summary",
+        "Technical volume",
+        "",
+        "3",
+        "The Executive Summary summarizes the entire proposal and is often written by senior decision makers like a vice president."
+    ],
+    [
+        "Which volume of a formal proposal is normally written by a team of engineers and scientists to lay out the proposed solution in detail?",
+        "Management volume",
+        "Technical volume",
+        "Cost volume",
+        "Resource volume",
+        "",
+        "2",
+        "The Technical volume details the proposed technical solution and is written by engineers and scientists."
+    ],
+    [
+        "Financial planners, auditors, comptrollers, and accountants typically write which volume of a formal proposal?",
+        "Executive Summary",
+        "Management volume",
+        "Cost volume",
+        "Resource volume",
+        "",
+        "3",
+        "The Cost volume provides detailed financial analysis and data and is written by financial planners, auditors, comptrollers, and accountants."
+    ],
+    [
+        "Which volume of a formal proposal describes the organizational structure and key players who will implement the proposal if accepted?",
+        "Management volume",
+        "Technical volume",
+        "Cost volume",
+        "Executive Summary",
+        "",
+        "1",
+        "The Management volume outlines organizational structure and key personnel, written by management/organization experts."
+    ],
+    [
+        "Human resource (HR) experts and facilities experts typically write which volume of a formal proposal?",
+        "Technical volume",
+        "Resource volume",
+        "Cost volume",
+        "Executive Summary",
+        "",
+        "2",
+        "The Resource volume analyzes required human and physical resources (staffing and facilities)."
+    ],
+    [
+        "In government proposals, source selection panels evaluate proposals strictly on effectiveness of solution, risks, costs (time and dollars), and capabilities/past performance.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "1",
+        "True. Government source selection panels rigorously evaluate all discrepancies and score solution effectiveness, risk, cost, and past performance."
+    ],
+    [
+        "A progress report is primarily written to:",
+        "Submit an initial bid in response to an RFP",
+        "Detail and document the ongoing status of an accepted project",
+        "Propose a brand-new unrelated research project",
+        "Apply for an entry-level engineering job",
+        "",
+        "2",
+        "Once a proposal is accepted and work begins, periodic progress reports document project status."
+    ],
+    [
+        "On larger projects, progress reports are also commonly known as:",
+        "Feasibility reports",
+        "Milestone reports",
+        "Thesis dissertations",
+        "Laboratory abstracts",
+        "",
+        "2",
+        "Milestone reports mark progress from one point to another on a larger project, and progress payments may depend on them."
+    ],
+    [
+        "Which of the following is NOT one of the three typical activities performed when writing a progress report?",
+        "Reviewing the original problem",
+        "Describing the original solution",
+        "Evaluating how well you are doing against schedule and budget",
+        "Proposing a completely new business company",
+        "",
+        "4",
+        "Progress reports typically do three things: review the original problem, describe the original solution, and evaluate progress so far."
+    ],
+    [
+        "How often should a progress report be submitted?",
+        "Always once at the very end of the project",
+        "Periodically as specified by the investor/client depending on project duration",
+        "Only when a major budget crisis occurs",
+        "Every single day for all projects",
+        "",
+        "2",
+        "Progress reports are written periodically (e.g., every 3 months, 6 months, or yearly) depending on project duration and client requirements."
+    ],
+    [
+        "In the standard outline of a progress report, the Introduction section contains:",
+        "Tasks Completed and Tasks Remaining",
+        "Purpose, Background, and Scope",
+        "Assessment and Contact",
+        "References and Appendix",
+        "",
+        "2",
+        "The Introduction of a progress report covers Purpose, Background, and Scope."
+    ],
+    [
+        "In the Status section of a progress report, which two subsections are standard?",
+        "Introduction and Conclusion",
+        "Tasks Completed and Tasks Remaining",
+        "Cost Volume and Resource Volume",
+        "Qualitative Data and Quantitative Data",
+        "",
+        "2",
+        "The Status section is divided into Tasks Completed and Tasks Remaining."
+    ],
+    [
+        "For each item under 'Tasks Completed' in a progress report, the writer should describe all of the following EXCEPT:",
+        "A description of the task and what was accomplished",
+        "How long it took to accomplish",
+        "Difficulties encountered, if any",
+        "Unrelated personal hobbies of team members",
+        "",
+        "4",
+        "Tasks Completed covers description, accomplishments, duration, and difficulties encountered."
+    ],
+    [
+        "Under 'Tasks Remaining' in a progress report, the writer should include:",
+        "Only tasks that have already been paid for",
+        "Timetable, strategy, risks, and approach for completing each remaining task",
+        "A copy of the author's resume",
+        "Only the final conclusion of the project",
+        "",
+        "2",
+        "Tasks Remaining describes what still needs to be done, the timetable/strategy, and risks with mitigation approaches."
+    ],
+    [
+        "The Conclusion of a progress report contains an Assessment (appraisal of current status and completion forecast) and Contact information.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "1",
+        "True. The Conclusion includes Assessment (current appraisal, progress to date, completion forecast) and Contact details."
+    ],
+    [
+        "Periodic 'progress' payments on real-world contracts may be contingent upon submitting satisfactory milestone/progress reports.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "1",
+        "True. Continuation of contracts or partial payments often depends on satisfactory progress reports."
+    ],
+    [
+        "Feasibility and recommendation reports are best described as:",
+        "Persuasive sales brochures written to promote one vendor",
+        "Objective, unbiased documents that identify and evaluate solutions to problems",
+        "Creative essays expressing an engineer's personal preferences",
+        "Status updates tracking project milestones",
+        "",
+        "2",
+        "Both feasibility and recommendation reports are unbiased, objective evaluations of solutions based on defined criteria."
+    ],
+    [
+        "What is the key difference between a feasibility report and a recommendation report?",
+        "Feasibility reports evaluate whether a single proposed solution is viable; recommendation reports compare several approaches to recommend the best one",
+        "Feasibility reports have no criteria; recommendation reports have no conclusion",
+        "Feasibility reports are always subjective; recommendation reports are objective",
+        "There is zero difference in purpose or scope",
+        "",
+        "1",
+        "Feasibility reports assess viability of a single solution; recommendation reports compare multiple solutions and recommend the most feasible one."
+    ],
+    [
+        "The author of a feasibility or recommendation report should have no personal stake ('no bet') in which solution is adopted.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "1",
+        "True. The author must remain unbiased and indifferent to whether any or all solutions are adopted."
+    ],
+    [
+        "In both Outline 8.1 (Feasibility) and Outline 8.2 (Recommendation), the Introduction consists of:",
+        "Explanation, Data, Interpretation",
+        "Purpose, Problem, Scope",
+        "Summary, Conclusions, Contact",
+        "Documentation and Appendix",
+        "",
+        "2",
+        "The Introduction covers Purpose, Problem, and Scope (proposed solution(s) and criteria in the order discussed)."
+    ],
+    [
+        "In the Discussion section of a feasibility or recommendation report, each criterion is evaluated using which three elements in order?",
+        "Explanation, Data, Interpretation",
+        "Hypothesis, Procedure, Error",
+        "Title, Abstract, Keywords",
+        "Cost, Resource, Management",
+        "",
+        "1",
+        "Each criterion subsection follows Explanation → Data → Interpretation."
+    ],
+    [
+        "In the Conclusion section of a feasibility report, the final step is to:",
+        "List blank data sheets for future experiments",
+        "Recommend or reject the proposed solution based on conclusions",
+        "Describe the author's graduation date",
+        "Compare two completely unrelated companies",
+        "",
+        "2",
+        "A feasibility report concludes by recommending or rejecting the proposed single solution based on data and interpretations."
+    ],
+    [
+        "What is the first critical step in writing either a feasibility or a recommendation report?",
+        "Buying the most expensive software tool",
+        "Clearly defining the problem that needs to be solved",
+        "Writing the Appendix before the Introduction",
+        "Picking a winning solution before establishing criteria",
+        "",
+        "2",
+        "You cannot evaluate a solution to a problem that is not clearly defined; writers must resist jumping straight to solutions."
+    ],
+    [
+        "Materials needed for additional reference information, but not strictly required to understand the report, should be placed in the:",
+        "Introduction",
+        "Scope",
+        "Appendix",
+        "Criterion Explanation",
+        "",
+        "3",
+        "Supplementary/background material that is not essential to core understanding belongs in the Appendix."
+    ],
+    [
+        "In a feasibility report, the 'Scope' subsection lists the proposed solution and the evaluation criteria in the exact order they will be discussed.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "1",
+        "True. Scope previews the proposed solution(s) and lists the criteria in the order they appear in the Discussion."
+    ],
+    [
+        "Because feasibility reports are objective, it is unacceptable to ever use their conclusions to support business decisions or sell goods and services.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "2",
+        "False. While the report itself must be unbiased, its conclusions and recommendations frequently are used to support decisions, promote ideas, or sell goods/services."
+    ],
+    [
+        "According to the pop quiz in Lecture 10, what is the initial amount of time an employer typically takes to review an applicant's résumé?",
+        "5–10 minutes",
+        "15–20 seconds minimum to 45 seconds maximum",
+        "2–3 minutes",
+        "At least 10 minutes",
+        "",
+        "2",
+        "Employers initially scan a résumé in just 15–20 seconds minimum to 45 seconds maximum."
+    ],
+    [
+        "What is the primary purpose of a professional résumé?",
+        "To directly secure a job offer without an interview",
+        "To serve as a marketing tool to obtain an interview",
+        "To list every personal detail including national ID and marital status",
+        "To provide a lengthy autobiography",
+        "",
+        "2",
+        "A résumé is a marketing tool whose goal is to obtain an interview, not a job directly."
+    ],
+    [
+        "What hidden message does a neat, well-organized, and error-free résumé communicate to an employer?",
+        "The applicant is likely neat, well-organized, attentive to detail, careful, and competent",
+        "The applicant spent too much time on formatting",
+        "The applicant has no technical skills",
+        "The applicant is overqualified",
+        "",
+        "1",
+        "The résumé reflects the candidate: neat/error-free appearance signals attention to detail, care, and competence."
+    ],
+    [
+        "Which of the following should be OMITTED from the Header of a modern engineering résumé?",
+        "Full name and city/country",
+        "Professional phone number and email address",
+        "LinkedIn or portfolio link, if relevant",
+        "National ID, marital status, and full home address",
+        "",
+        "4",
+        "Keep the header concise; do NOT include national ID, marital status, or full street address."
+    ],
+    [
+        "Which of the following is the BEST example of an Objective Statement for an engineering résumé?",
+        "'Seeking a challenging position in a dynamic company.'",
+        "'An internship allowing me to utilize my knowledge in different areas.'",
+        "'To obtain an entry-level Junior Network Engineer position where I can apply my knowledge of computer networks, routing, and switching while developing practical skills.'",
+        "'I want a high-paying job anywhere in engineering.'",
+        "",
+        "3",
+        "A strong objective names the target position, identifies relevant technical knowledge, and shows how the candidate will contribute and grow."
+    ],
+    [
+        "Why is 'seeking a challenging position' considered a weak Objective Statement?",
+        "It is too specific and technical",
+        "It is generic and fails to name the target position or relevant skills",
+        "It includes too many GPA decimal places",
+        "It uses active engineering terminology",
+        "",
+        "2",
+        "Generic phrasing raises too many unanswered questions and does not communicate the target role or candidate's qualifications."
+    ],
+    [
+        "When listing a GPA of 3.062 on a résumé, how does Lecture 10 instruct you to round it?",
+        "Round up to 3.1",
+        "Round down to the nearest tenth (3.0)",
+        "Keep all three decimal places (3.062)",
+        "Round to the nearest whole number (3)",
+        "",
+        "2",
+        "Lecture 10 specifically advises rounding GPA down to the nearest tenth (e.g., 3.0, not 3.062)."
+    ],
+    [
+        "On a fresh graduate's résumé, which section can be placed prominently near the top?",
+        "Education and relevant coursework",
+        "Past employer conflicts",
+        "Unrelated high school hobbies",
+        "Marital status and national ID",
+        "",
+        "1",
+        "For fresh graduates, Education (university, faculty, degree, specialization, graduation date, GPA, and relevant coursework) should be prominent."
+    ],
+    [
+        "In the Education section, you should include your graduation date or expected graduation date (e.g., 'Expected Graduation Date: May 2023').",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "1",
+        "True. Always clearly state the graduation date or expected graduation date."
+    ],
+    [
+        "A well-written résumé objective statement connects the employer's company goals to the applicant's personal skills and career goals.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "1",
+        "True. A good objective emphasizes key qualifications and relates company goals to personal career goals."
+    ],
+    [
+        "In the standard structure of a research paper, what typically appears immediately after the Abstract?",
+        "Acknowledgements",
+        "Introduction",
+        "List of references",
+        "Conclusion and future work",
+        "",
+        "2",
+        "The structure runs: Title → Authors → Abstract → Introduction → Related work → Outline → Body → Summary/Future work → Acknowledgements → References."
+    ],
+    [
+        "What is the recommended guideline for a research paper's Title?",
+        "Use as many uncommon abbreviations as possible",
+        "Make it as short as possible without uncommon abbreviations, yet specific and searchable",
+        "Write a full paragraph summarizing the results",
+        "Avoid including key search phrases",
+        "",
+        "2",
+        "A good title is short, self-explanatory, precise, free of obscure abbreviations, and contains key searchable phrases."
+    ],
+    [
+        "Who qualifies to be listed as an author of a research paper?",
+        "Anyone who provided funding without intellectual work",
+        "Only the person who formatted the bibliography",
+        "An individual who made a significant intellectual contribution, helped draft/revise it, and approved the final version",
+        "Every member of the department automatically",
+        "",
+        "3",
+        "Authorship requires significant intellectual contribution, drafting/revising involvement, and approval of the final version."
+    ],
+    [
+        "Including an individual as an author when they have made no intellectual contribution to the paper is:",
+        "Standard courtesy",
+        "Against ethical grounds",
+        "Required by journals",
+        "Encouraged for undergraduate theses",
+        "",
+        "2",
+        "Adding a non-contributing author violates research ethics."
+    ],
+    [
+        "What is the typical word limit for the Abstract of a research paper?",
+        "50 to 75 words",
+        "150 to 200 words",
+        "500 to 800 words",
+        "1,000 to 1,500 words",
+        "",
+        "2",
+        "Lecture 11 specifies that an abstract is typically no more than 150 to 200 words."
+    ],
+    [
+        "In a research paper's Abstract, references and mathematical equations should be:",
+        "Maximized to show rigor",
+        "Kept to a minimum",
+        "Included in every single sentence",
+        "Replaced with unlabelled charts",
+        "",
+        "2",
+        "Abstracts should keep references and equations/mathematical expressions to a minimum."
+    ],
+    [
+        "What is the primary purpose of the 'Related Work' section in a research paper?",
+        "To repeat the abstract word-for-word",
+        "To give credit to previous work addressing similar problems and establish the originality of the current work",
+        "To thank external funding agencies",
+        "To list the authors' contact details",
+        "",
+        "2",
+        "Related Work credits prior research and establishes how the current paper differs and contributes originally."
+    ],
+    [
+        "Where is the 'Outline of the rest of the paper' typically placed?",
+        "At the very end of the References section",
+        "At the end of the Introduction section",
+        "Inside the Acknowledgements",
+        "Above the Title",
+        "",
+        "2",
+        "The outline describing subsequent sections (e.g., 'In Section 2 we introduce...') typically ends the Introduction."
+    ],
+    [
+        "What does 'inside-out writing' recommend when drafting a research paper?",
+        "Write the Abstract first, then References, then stop",
+        "Fill in the Body first, then write Introduction, Related Work, Conclusion, and finally the Abstract",
+        "Write the Acknowledgements before conducting any research",
+        "Publish the paper before reviewing diagrams",
+        "",
+        "2",
+        "Inside-out writing starts with the core Body, followed by Introduction, Related Work, Conclusion, and finally the Abstract."
+    ],
+    [
+        "External funding sources and non-authors who made significant contributions are thanked in the:",
+        "Abstract",
+        "Acknowledgements",
+        "Title",
+        "Outline",
+        "",
+        "2",
+        "The Acknowledgements section recognizes funding sources, helpful non-authors, colleagues, and insightful anonymous referees."
+    ],
+    [
+        "A thesis or dissertation is best defined as:",
+        "A brief weekly memo summarizing meeting notes",
+        "A scholarly document submitted in support of candidature for a degree or professional qualification presenting research and findings",
+        "A marketing flyer sent to prospective clients",
+        "A one-page job application summary",
+        "",
+        "2",
+        "A thesis/dissertation presents scholarly research and findings to support a candidate's degree or professional qualification."
+    ],
+    [
+        "Which of the following should the Research Problem section of a thesis accomplish?",
+        "Avoid explaining why the research was undertaken",
+        "Provide sufficient background, highlight the shortage/gap in current knowledge, and state achievable, measurable objectives",
+        "Hide any limitations in current theory",
+        "Focus only on personal feelings about the topic",
+        "",
+        "2",
+        "The Research Problem provides background, identifies the knowledge gap, and states achievable, measurable research objectives."
+    ],
+    [
+        "What is the typical length of the Abstract in a thesis/dissertation?",
+        "One sentence only",
+        "Not more than half to one page",
+        "Five to ten pages",
+        "Exactly 20 pages",
+        "",
+        "2",
+        "A thesis abstract is typically not more than half a page to one page, highlighting the problem and principal results."
+    ],
+    [
+        "In the general structure of a thesis, which chapter reviews relevant literature to inform the research issue and identify gaps in knowledge?",
+        "Title page",
+        "Literature Review",
+        "Acknowledgements",
+        "Bibliography",
+        "",
+        "2",
+        "The Literature Review is comprehensive yet concise, includes key references, summarizes current knowledge, and identifies gaps or conflicts."
+    ],
+    [
+        "Which chapter of a thesis covers sample size, sampling technique, instrumentation specifications/calibration, and validity/reliability checks?",
+        "Abstract",
+        "Materials & Method (Methodology)",
+        "Future Work",
+        "Title page",
+        "",
+        "2",
+        "Materials & Method details sample size/population, sampling techniques, instrument calibration, and tool validity/reliability."
+    ],
+    [
+        "In the Discussion & Interpretation chapter of a thesis, the writer should demonstrate:",
+        "Logical progression of ideas, recognition of data significance, higher-level analysis, and ability to deal with contradiction",
+        "Avoidance of any contradictory data",
+        "Copying the Literature Review word-for-word",
+        "Only listing raw numbers without explanation",
+        "",
+        "1",
+        "Discussion & Interpretation synthesizes ideas logically, interprets data significance, and transparently addresses contradictions."
+    ],
+    [
+        "What must the concluding part ('The End Part') of a thesis clearly express?",
+        "Only new unverified hypotheses",
+        "Concise conclusions linked to results, confirmation that stated objectives were addressed, and directions for future work",
+        "A complete copy of the Table of Contents",
+        "A list of personal hobbies",
+        "",
+        "2",
+        "The End Part links conclusions to results, addresses all stated objectives, and clearly outlines opportunities for future work."
+    ],
+    [
+        "Which of the following is NOT a sign of a poor thesis?",
+        "Lack of novelty/originality",
+        "Lack of coherence and well-structured argument",
+        "Lack of understanding of the theory or substantive data",
+        "Strong original contribution supported by validated data",
+        "",
+        "4",
+        "A strong original contribution supported by solid data characterizes a quality thesis, not a poor one."
+    ],
+    [
+        "Just like a research paper, listing an individual as an author of a thesis who made no significant intellectual contribution is unethical.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "1",
+        "True. Authorship requires intellectual contribution, drafting/revising participation, and approval of the final version."
+    ],
+    [
+        "In a thesis, checking whether the scope of the current work matches what is actually delivered helps prevent a mismatch between expectation and deliverable.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "1",
+        "True. Clearly defining and checking the scope ensures expectations align with actual thesis deliverables."
+    ]
+];
+
+export const data_tw_g2 = [
+    [
+        "According to the syllabus for HS201 Technical Writing, which textbook is assigned for the course?",
+        "The Elements of Style by Strunk & White",
+        "Pocket Book of Technical Writing for Engineers and Scientists by Leo Finkelstein, Jr.",
+        "Technical Communication by Mike Markel",
+        "Engineering Writing Essentials by Tamer Helmy",
+        "",
+        "2",
+        "The course textbook is 'Pocket Book of Technical Writing for Engineers and Scientists' by Leo Finkelstein, Jr. (3rd edition, McGraw-Hill, 2008)."
+    ],
+    [
+        "In the technical definition of 'time' presented in Lecture 1, time is measured based on the microwave spectral line emitted by which atom?",
+        "Hydrogen-1",
+        "Carbon-12",
+        "Cesium-133",
+        "Silicon-28",
+        "",
+        "3",
+        "Lecture 1 defines time technically using the microwave spectral line emitted by cesium atoms with an atomic weight of 133 and a frequency of 9,192,631,770 Hz."
+    ],
+    [
+        "Which two measures determine how well a technical writer has communicated with their audience?",
+        "Word count and visual creativity",
+        "How well the reader understands the intended meaning, and how well that understanding fulfills the purpose",
+        "Number of metaphors used and length of sentences",
+        "Use of emotional language and abstract nouns",
+        "",
+        "2",
+        "Success in technical writing is measured by: (1) precise reader understanding of the writer's meaning, and (2) fulfilling the intended purpose/need."
+    ],
+    [
+        "When considering the audience for a technical document, a writer should evaluate the reader's:",
+        "Favorite hobbies and personal background",
+        "Knowledge, skill level, and specialization",
+        "Political opinions and age group",
+        "Preferred font colors only",
+        "",
+        "2",
+        "Technical writers tailor content by considering the reader's knowledge, skill level, and specialization."
+    ],
+    [
+        "In the HS201 course assessment breakdown, which component carries the highest percentage of marks?",
+        "Attendance / Homework (20 marks)",
+        "Midterm Exam (30 marks)",
+        "Final Exam (50 marks)",
+        "Group Project (40 marks)",
+        "",
+        "3",
+        "The assessment breakdown is Attendance/Homework (20 marks), Midterm (30 marks), and Final Exam (50 marks)."
+    ],
+    [
+        "Why might an engineer write a technical report as 'a record you may use yourself'?",
+        "To avoid citing any references",
+        "In case they must perform the same work again at a later time",
+        "To entertain future employees",
+        "To replace the need for laboratory testing",
+        "",
+        "2",
+        "Reports preserve work details so you can reliably repeat or reference the work later."
+    ],
+    [
+        "On the Ladder of Abstraction, placing 'Circuit component' above 'Resistor' means 'Circuit component' is:",
+        "More specific and concrete",
+        "Higher in abstraction and broader",
+        "Lower in abstraction and narrower",
+        "Identical in precision to a 1k Ohm resistor",
+        "",
+        "2",
+        "Higher rungs on the Ladder of Abstraction represent broader, more general, and less precise categories."
+    ],
+    [
+        "Technical writing is described as 'pleasant activity for fun and relaxation' rather than hard work.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "2",
+        "False. Creative writing is described as a pleasant activity for fun and relaxation; technical writing involves hard work, objective precision, and tough words."
+    ],
+    [
+        "Which of the following is NOT listed as a topic in the HS201 course contents?",
+        "Ethical Considerations",
+        "Feasibility and Recommendation Reports",
+        "Graduation Project Thesis",
+        "Creative Fiction and Poetry",
+        "",
+        "4",
+        "Creative fiction and poetry are not part of the HS201 Technical Writing syllabus."
+    ],
+    [
+        "Technical writing is fundamentally technical report writing that shares technical information in a precise way.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "1",
+        "True. Lecture 1 explicitly states that technical writing is basically technical report writing designed to share technical information precisely."
+    ],
+    [
+        "According to Lecture 2, what is the primary reason plagiarism has grown significantly in recent years?",
+        "The invention of the printing press",
+        "The widespread accessibility of the internet",
+        "Shorter university semesters",
+        "Newer citation formatting rules",
+        "",
+        "2",
+        "Lecture 2 notes that years ago plagiarism cost more in time and money than it was worth, but the internet has made copying easy and widespread."
+    ],
+    [
+        "Which of the following does an unethical document do to its reader?",
+        "Helps the reader make the best decision",
+        "Puts the reader at a disadvantage, preventing them from making the best decision",
+        "Provides complete and accurate citations",
+        "Clarifies complex statistical data honestly",
+        "",
+        "2",
+        "An unethical document puts the reader at a disadvantage by withholding truth or misleading them."
+    ],
+    [
+        "What are the two key areas of ethics specifically highlighted in Chapter II of the course?",
+        "Punctuation and grammar",
+        "Plagiarism and image alteration",
+        "Resume layout and cover letters",
+        "Cost estimation and scheduling",
+        "",
+        "2",
+        "Lecture 2 specifically focuses on two key ethical areas: plagiarism and image alteration."
+    ],
+    [
+        "Under the 'Ethics Model for Technical Writers,' all of the following are positive principles EXCEPT:",
+        "Be objective and factual",
+        "Be truthful and honorable",
+        "Give credit and don't deceive",
+        "Inject personal bias to persuade readers",
+        "",
+        "4",
+        "Technical writers must remain objective, accurate, truthful, factual, honorable, and legal—never injecting personal bias."
+    ],
+    [
+        "Publishing a new paper that contains very little addition to a previously published paper by the same author is known as:",
+        "Dual/Duplicate publication",
+        "Segmented publication",
+        "Lack of citation",
+        "Word-for-word quotation",
+        "",
+        "1",
+        "Dual/Duplicate publication is a form of self-plagiarism involving a new publication with little addition to an earlier one."
+    ],
+    [
+        "Cloning text from your own earlier paper without providing a proper reference is called:",
+        "Text recycling",
+        "Poor paraphrasing",
+        "Proper summarization",
+        "Peer review",
+        "",
+        "1",
+        "Text recycling is the self-plagiarism practice of cloning one's own prior text without proper reference."
+    ],
+    [
+        "Which of the following is the BEST solution to fix 'poor paraphrasing' plagiarism?",
+        "Change every third word using a thesaurus",
+        "Consider the main idea, then rewrite the entire passage in your own words and sentence structure",
+        "Remove the citation so the reader doesn't compare it to the original",
+        "Keep the original sentence structure and add a footnote",
+        "",
+        "2",
+        "Fixing poor paraphrasing requires understanding the main point and rewriting it completely using your own words and sentence structure (plus citing it)."
+    ],
+    [
+        "To fix 'lack of citation' plagiarism, a writer must:",
+        "Put quotation marks around every paraphrase",
+        "Give proper credit through citations even when the idea is written completely in their own words",
+        "Delete all references from the bibliography",
+        "Only cite direct quotes longer than three lines",
+        "",
+        "2",
+        "A paraphrase still uses another author's idea, so proper citation is mandatory even when no original words are copied."
+    ],
+    [
+        "Most academic journals are interested in publishing recycled or previously published material.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "2",
+        "False. Lecture 2 states that most journals are only interested in original material."
+    ],
+    [
+        "Citing your sources properly gives authority and credibility to the information in your technical document.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "1",
+        "True. Proper citation credits original authors and gives authority to the writer's own work."
+    ],
+    [
+        "Consider: 'In farming, a stall is a single, three-sided compartment that is designed to shelter an animal in a barn or stable.' What is the classification in this definition?",
+        "a stall",
+        "a single, three-sided compartment",
+        "designed to shelter an animal in a barn or stable",
+        "In farming",
+        "",
+        "2",
+        "The classification (general category) is 'a single, three-sided compartment.' 'In farming' is the qualifier, and the remainder is the differentiation."
+    ],
+    [
+        "Consider: 'In driving, a stall is an operating condition in which a sudden and unexpected loss of power occurs.' What is the differentiation?",
+        "In driving",
+        "a stall",
+        "an operating condition",
+        "in which a sudden and unexpected loss of power occurs",
+        "",
+        "4",
+        "The differentiation ('in which a sudden and unexpected loss of power occurs') distinguishes this condition from other operating conditions."
+    ],
+    [
+        "When writing a technical definition, what is usually the MOST difficult part?",
+        "Adding brackets around the term",
+        "Determining the proper classification (general category) for the term",
+        "Typing the term in bold font",
+        "Writing the bibliography",
+        "",
+        "2",
+        "Lecture 3 highlights that determining the proper classification—neither too broad nor too narrow—is the most difficult part."
+    ],
+    [
+        "Which of the following is an example of using a qualifier incorrectly (omitting it when needed)?",
+        "Saying 'In flying, a stall is...' to an aviation student",
+        "Assuming the reader automatically knows which of three meanings of 'stall' you mean",
+        "Specifying 'In water softening, zeolite is...'",
+        "Defining 'resistor' as a circuit component",
+        "",
+        "2",
+        "Never assume an audience will automatically know which meaning of a multi-meaning term you intend; always provide a qualifier."
+    ],
+    [
+        "In the water softening example, defining zeolite as 'an exchange resin that gains sodium ions while releasing calcium and magnesium ions' is ONLY appropriate if:",
+        "The reader has no technical background",
+        "The audience understands what ions, exchange resin, calcium, and sodium are",
+        "You want to use creative writing",
+        "The document is a fictional story",
+        "",
+        "2",
+        "Technical terms used inside a definition are acceptable only when the target audience is known to understand them."
+    ],
+    [
+        "Technical definitions appear in which phase of a product's life cycle?",
+        "Only before development (in proposals)",
+        "Only during development (in progress reports)",
+        "Only after development (in marketing and support)",
+        "Before, during, and after development",
+        "",
+        "4",
+        "Technical definitions are used across all stages: planning/proposals, progress reports, and post-development marketing/support documents."
+    ],
+    [
+        "Which form of extension traces the origin, historical naming, or linguistic roots of a technical term?",
+        "Exemplification",
+        "Etymology",
+        "Cause and effect",
+        "Classification",
+        "",
+        "2",
+        "Etymology explains a term's origin, coinage, and historical name changes."
+    ],
+    [
+        "Which form of extension clarifies a term by explaining how it works or listing the sequential steps involved?",
+        "Process",
+        "Etymology",
+        "Comparison and contrast",
+        "Qualifier",
+        "",
+        "1",
+        "A process extension explains a procedure or operational steps to help readers grasp the definition."
+    ],
+    [
+        "In a formal definition statement, a qualifier is placed at the very end after the differentiation.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "2",
+        "False. The formula is: (Qualifier +) Term = Classification + Differentiation—so the qualifier comes at the start."
+    ],
+    [
+        "Adding an extension to a technical definition helps bridge the gap when the reader's knowledge or skill level requires more than a single sentence.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "1",
+        "True. Extensions provide additional context, examples, or explanations suited to the reader's skill level."
+    ],
+    [
+        "According to Lecture 4, which ink colors are acceptable if a laboratory report is hand-written?",
+        "Red or green ink",
+        "Blue or black ink",
+        "Pencil only",
+        "Yellow highlighter",
+        "",
+        "2",
+        "Hand-written laboratory reports should be written neatly in blue or black ink."
+    ],
+    [
+        "Which of the following belongs on the Title Page (Part 1) of a standard laboratory report?",
+        "Error calculations and graphs",
+        "Clear title, your name, lab date, due date, lab partners' names, and teacher's name",
+        "Emergency shut-down procedures",
+        "Full list of web references",
+        "",
+        "2",
+        "Part 1 (Title page) includes the descriptive title, author's name, lab date, due date, lab group partners' names, and instructor's name."
+    ],
+    [
+        "Which three elements belong in the Introduction (Part 2) of a laboratory report?",
+        "Raw data, graphs, and bibliography",
+        "Purpose/objective, background information, and hypothesis",
+        "Emergency shutdown, blank sheets, and safety hazards",
+        "Deviations, partners' names, and due date",
+        "",
+        "2",
+        "The Introduction states the purpose/objective, provides background information, and presents the hypothesis."
+    ],
+    [
+        "When a student writes 'I predicted that temperature would double,' how should it be revised for a lab report?",
+        "'We predicted that temperature would double.'",
+        "'It was predicted that temperature would double.'",
+        "'You will predict that temperature doubles.'",
+        "'I guess temperature doubled.'",
+        "",
+        "2",
+        "Replace first-person 'I predicted' with objective third-person past tense: 'It was predicted...'"
+    ],
+    [
+        "Why should the Materials and Procedure section be written with sufficient detail?",
+        "To make the report as long as possible",
+        "So that anyone reading it could duplicate the experiment accurately",
+        "To avoid showing any data tables",
+        "To hide deviations from the original lab manual",
+        "",
+        "2",
+        "Sufficient detail ensures reproducibility so any reader can duplicate the experiment."
+    ],
+    [
+        "In a Pre-Laboratory report, which item ensures students know how to respond safely if something goes wrong during testing?",
+        "Blank data sheets",
+        "Emergency shut-down procedure and general safety hazards/precautions",
+        "Conclusions section",
+        "Literature review",
+        "",
+        "2",
+        "Pre-lab reports explicitly require an emergency shut-down procedure alongside general safety hazards and required precautions."
+    ],
+    [
+        "Where should theoretical equations, their limitations, and their sources be documented in a Pre-Laboratory report?",
+        "Cover page",
+        "Theoretical analysis and sample calculations",
+        "Blank data sheets",
+        "Emergency shut-down procedure",
+        "",
+        "2",
+        "Theoretical analysis and sample calculations document the governing theory, equations, limitations, and sources."
+    ],
+    [
+        "In a laboratory report, making a statement that is purely opinion without experimental evidence is:",
+        "Recommended in the Analysis section",
+        "Strictly discouraged—all statements must be supported with experimental data",
+        "Required in the Data section",
+        "Permitted in the Title page",
+        "",
+        "2",
+        "Lecture 4 emphasizes supporting every statement with experimental data and never stating pure opinion without evidence."
+    ],
+    [
+        "In a laboratory report, qualitative (non-numerical) observations can be presented as written sentences or drawings.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "1",
+        "True. Qualitative data may be written out as descriptive sentences or illustrated as drawings."
+    ],
+    [
+        "The References section (Part 7) of a laboratory report only needs to list textbooks, not websites or other researched sources.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "2",
+        "False. All researched information cited within the paper must be listed in the References section."
+    ],
+    [
+        "Where are descriptions of mechanisms most commonly found in engineering practice?",
+        "Poetry anthologies and fiction novels",
+        "User and maintenance manuals, sales/reference material, and technical journals",
+        "Personal diaries and text messages",
+        "Blank pre-lab data sheets",
+        "",
+        "2",
+        "Mechanism descriptions commonly appear in user/maintenance manuals, sales and reference literature, and technical journals."
+    ],
+    [
+        "Which audience skill level can mechanism descriptions be written for?",
+        "Exclusively Nobel Prize winners",
+        "Only elementary school students",
+        "A wide range of audience skills from average to expert",
+        "Only lawyers and judges",
+        "",
+        "3",
+        "Mechanism descriptions are written for a wide range of audience skill levels, typically from average to expert."
+    ],
+    [
+        "In the Introduction of the 33-kΩ, 1-watt carbon resistor example, describing it as a 'small cylinder with wire leads extending from each end' with 'smooth, brown plastic' covers its:",
+        "Cost estimate",
+        "Overall appearance (shape, material, texture, finish)",
+        "Historical etymology",
+        "Future work",
+        "",
+        "2",
+        "Describing shape, color, material, finish, texture, weight, and size establishes the mechanism's overall appearance."
+    ],
+    [
+        "When describing each individual part in Section 2 (Discussion) of a mechanism description, what is the FIRST thing you write for that part?",
+        "A transition statement to the next part",
+        "A technical definition of the part",
+        "The bibliography",
+        "The conclusion",
+        "",
+        "2",
+        "Each part subsection begins with a technical definition of the part, followed by extensions, function/purpose, physical description, and transition."
+    ],
+    [
+        "In the resistor example, which part is described first in Section 2.1?",
+        "Color bands",
+        "Carbon element",
+        "Outer packaging box",
+        "Soldering iron",
+        "",
+        "2",
+        "Section 2.1 introduces and defines the Carbon Element as the primary active component of the resistor."
+    ],
+    [
+        "Why should a mechanism description avoid visuals that have 'too much' complexity?",
+        "Complex visuals cost too much ink",
+        "Overly complex visuals overwhelm and confuse the reader instead of clarifying the text",
+        "Visuals should never be clearer than text",
+        "Simple visuals violate copyright",
+        "",
+        "2",
+        "Visuals should clarify the worded description—using visuals with too much or too little complexity reduces effectiveness."
+    ],
+    [
+        "Which statement accurately describes the numbering of figures and tables in a technical report?",
+        "Figures and tables share one continuous numbering list (e.g., Fig 1, Table 2, Fig 3)",
+        "Each visual type (figures, tables, equations, photos) has its own separate sequence numbering",
+        "Visuals should never be numbered",
+        "Only the final visual in a chapter receives a number",
+        "",
+        "2",
+        "Run separate sequence numbers for each category of visual (figures, tables, equations, photographs)."
+    ],
+    [
+        "In the resistor example, listing parts as 'carbon element, wire leads, casing, and color bands' demonstrates ordering from inside out—which is an example of:",
+        "Functional order",
+        "Spatial order",
+        "Alphabetical order",
+        "Chronological order",
+        "",
+        "2",
+        "Inside-out (from internal carbon element outward to casing and color bands) is a spatial ordering pattern."
+    ],
+    [
+        "Mechanism descriptions only apply to massive, complex machines like space shuttles—not simple items like mechanical fasteners or resistors.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "2",
+        "False. Mechanisms range in complexity from simple circuit components and mechanical fasteners to supercomputers and space shuttles."
+    ],
+    [
+        "Each visual in a mechanism description should have both an assigned sequence number and a descriptive name.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "1",
+        "True. Every visual must carry an assigned sequence number and descriptive title/name."
+    ],
+    [
+        "In the car engine comparison from Lecture 6, describing 'pistons, rods, cylinders, valves, and spark plugs' is an example of a:",
+        "Process description",
+        "Mechanism description",
+        "Conceptual process description",
+        "Progress report",
+        "",
+        "2",
+        "Focusing on the physical parts of an engine (pistons, cylinders, valves) is a mechanism description; focusing on strokes/events is a process description."
+    ],
+    [
+        "Which of the following is the BEST definition of a process description?",
+        "A report evaluating whether a vendor's price is reasonable",
+        "A short report conveying how a change takes place through a series of stages over time",
+        "A one-page marketing summary of job experience",
+        "A table comparing three competing suppliers",
+        "",
+        "2",
+        "A process description explains how a change occurs through a series of stages over time leading to an outcome."
+    ],
+    [
+        "In the Introduction of a process description of a mechanism in operation, the major steps should be listed:",
+        "In reverse alphabetical order",
+        "In the exact order that they will be discussed in the Discussion section",
+        "Without mentioning the mechanism's function",
+        "Only inside the Appendix",
+        "",
+        "2",
+        "Always list the major steps in the Introduction in the exact sequential order they will be presented."
+    ],
+    [
+        "In the Air Conditioner process description example, the target audience is described as:",
+        "PhD thermodynamicists",
+        "General audience with no expertise in air conditioning, fluid mechanics, or thermodynamics",
+        "HVAC sales executives only",
+        "Government auditors",
+        "",
+        "2",
+        "The example explicitly states the audience is general with no expertise in air conditioning, fluid mechanics, or thermodynamics."
+    ],
+    [
+        "In the Air Conditioner example, what is the FIRST step described in Section 2.1?",
+        "Evaporation",
+        "Compression",
+        "Expansion",
+        "Condensation",
+        "",
+        "2",
+        "Section 2.1 defines and explains Compression (forcing a given volume of refrigerant vapor into a smaller volume)."
+    ],
+    [
+        "In a process description, visuals need to show something rarely seen in static mechanism visuals. What is that?",
+        "A color photograph of the author",
+        "Movement through space and time (a dynamic change)",
+        "A table of employee salaries",
+        "A pie chart of market share",
+        "",
+        "2",
+        "Process visuals illustrate dynamic progression—movement through space and time—rather than just a static slice of time."
+    ],
+    [
+        "What simple visual technique is recommended in Lecture 6 to show movement through space and time in a process diagram?",
+        "Removing all labels from the diagram",
+        "Using well-placed arrows",
+        "Using smaller fonts",
+        "Deleting the caption",
+        "",
+        "2",
+        "Well-placed arrows effectively communicate direction and movement through space and time."
+    ],
+    [
+        "What is the main difference between the Introduction of a conceptual process description and that of a mechanism-in-operation process description?",
+        "Conceptual process descriptions omit the description of a physical mechanism's operation",
+        "Conceptual process descriptions have no Introduction",
+        "Conceptual process descriptions list physical dimensions and colors",
+        "Conceptual process descriptions must be written as poems",
+        "",
+        "1",
+        "A conceptual process description introduces the process without describing the operation of a physical mechanism."
+    ],
+    [
+        "In a process description, each step in the Discussion section should begin with a technical definition of that step.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "1",
+        "True. Each step subsection defines the step technically, explains its purpose/function, describes what happens, and transitions to the next step."
+    ],
+    [
+        "A process description must never include a Conclusions section because processes are ongoing.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "2",
+        "False. Every process description ends with a Conclusions section summarizing the function and major steps and giving a sense of finality."
+    ],
+    [
+        "According to Lecture 7, winning or losing a formal proposal is based on all of the following EXCEPT:",
+        "Quality of the proposed solution",
+        "Credibility of the proposing organization",
+        "Estimated cost of implementing the proposal",
+        "The font color used on the binder cover",
+        "",
+        "4",
+        "Formal proposals are judged on solution quality, organizational credibility, and estimated implementation cost."
+    ],
+    [
+        "Which statement accurately contrasts Formal and Informal proposals?",
+        "Formal proposals are short individual letters; informal proposals are multi-volume team bids",
+        "Formal proposals are large comprehensive documents produced by a team of experts on behalf of an organization; informal proposals are short limited-scope documents written by an individual",
+        "Both are always handwritten in pencil",
+        "Neither requires describing the problem",
+        "",
+        "2",
+        "Formal proposals are lengthy team efforts for an organization; informal proposals are short, limited-scope documents by individuals."
+    ],
+    [
+        "When writing a proposal, why must you remember that the recipient has their own interests and goals?",
+        "So you can ignore their goals completely",
+        "To show the recipient that the proposed activity will be a good investment for them",
+        "To hide the actual project cost",
+        "To avoid competing with other proposers",
+        "",
+        "2",
+        "Persuading the recipient requires demonstrating that your proposal aligns with their goals and represents a good investment."
+    ],
+    [
+        "Formal proposals frequently take ______ to produce and can cost ______.",
+        "A few hours; nothing",
+        "Months; tens of thousands of dollars",
+        "One day; fifty dollars",
+        "Ten years; one million dollars minimum",
+        "",
+        "2",
+        "Lecture 7 notes that formal proposals frequently take months to produce at a cost of tens of thousands of dollars."
+    ],
+    [
+        "In government proposals, why is the evaluation process especially rigorous and unforgiving?",
+        "Because government reviewers enjoy rejecting documents",
+        "Because federal tax dollars are involved and content, layout, and procedures are precisely spelled out",
+        "Because government proposals never include budgets",
+        "Because only one company is allowed to bid",
+        "",
+        "2",
+        "Government proposals involve federal tax dollars and follow strictly defined procedures and comprehensive evaluation."
+    ],
+    [
+        "Who typically serves on a government 'source selection panel'?",
+        "Only marketing interns",
+        "Experts in technical, management, human resource, financial, and other areas",
+        "Only the company's own vice president",
+        "High school students",
+        "",
+        "2",
+        "Source selection panels comprise specialists from technical, management, HR, financial, and related fields."
+    ],
+    [
+        "What do source selection panels aggressively look for when evaluating competing proposals?",
+        "Discrepancies between tasks and skills, skills and costs, and management philosophy and organizational structure",
+        "Typographical jokes",
+        "The longest possible appendices",
+        "Personal anecdotes about the authors",
+        "",
+        "1",
+        "Panels aggressively scrutinize consistency across tasks, skills, costs, management philosophy, and organizational structure."
+    ],
+    [
+        "Which volume of a formal proposal is specifically responsible for detailing facilities that must be located, modified, or built?",
+        "Executive Summary",
+        "Resource volume",
+        "Technical volume",
+        "Cost volume",
+        "",
+        "2",
+        "The Resource volume covers both human resources (HR) and physical resources/facilities."
+    ],
+    [
+        "Simply having an effective technical solution guarantees a winning proposal even if you cannot prove you have the skills and resources to implement it.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "2",
+        "False. An effective solution means little if you cannot prove you can implement it (e.g., via skills, resources, and prior performance)."
+    ],
+    [
+        "In a formal proposal, the Executive Summary is important because it may be the only part of the proposal that many busy readers actually look at.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "1",
+        "True. Many senior readers rely exclusively on the Executive Summary to grasp the substance of the proposal."
+    ],
+    [
+        "Which term is described in Lecture 8 as a 'tell me what you have done for me lately' report?",
+        "Feasibility report",
+        "Activity report",
+        "Pre-lab report",
+        "Cover letter",
+        "",
+        "2",
+        "An activity report provides the ongoing status of a project you are responsible for—a 'tell me what you have done for me lately' report."
+    ],
+    [
+        "Which four report names in Lecture 8 basically do the same thing and contain the same kinds of information?",
+        "Resume, CV, Cover Letter, Bio",
+        "Progress report, status report, milestone report, and activity report",
+        "Thesis, Dissertation, Paper, Abstract",
+        "Proposal, RFP, Invoice, Receipt",
+        "",
+        "2",
+        "Progress, status, milestone, and activity reports all serve essentially the same function and share similar content."
+    ],
+    [
+        "Which of the following is NOT one of the investor questions answered in a progress report?",
+        "Are you on schedule?",
+        "Are you within budget?",
+        "What problems have you encountered and do you require help?",
+        "What was your high school GPA?",
+        "",
+        "4",
+        "Investors care about schedule, budget, risks, problems, remaining work/plans, needed assistance, and overall assessment."
+    ],
+    [
+        "When reviewing the original problem in a progress report, Lecture 8 states you should:",
+        "Invent a completely different problem",
+        "Reference the original proposal by number or title (you may copy this part from the original proposal)",
+        "Never mention the original proposal",
+        "Delete all dates from the original plan",
+        "",
+        "2",
+        "Reviewing the original problem references the proposal by number/title and may copy the problem statement directly."
+    ],
+    [
+        "When writing the 'Heading' of a standard progress report, which four fields are included?",
+        "Title, GPA, Skills, Hobbies",
+        "Date, To, From, Re",
+        "Hypothesis, Procedure, Data, Error",
+        "Cost, Resource, Management, Executive Summary",
+        "",
+        "2",
+        "A memo-style heading for a progress report lists Date, To, From, and Re."
+    ],
+    [
+        "What does the 'Scope' subsection in a progress report's Introduction describe?",
+        "Every future job you hope to get",
+        "The specific tasks covered in this particular report",
+        "The company's total annual revenue",
+        "All rejected competing proposals",
+        "",
+        "2",
+        "Scope clearly specifies which project tasks are covered in the current progress report."
+    ],
+    [
+        "Which of the following formats can a progress report take?",
+        "Only a 100-page bound book",
+        "Anything from a simple letter to a multi-page document, following client/boss requirements",
+        "Exclusively a PowerPoint slideshow",
+        "Only an oral phone call",
+        "",
+        "2",
+        "Progress reports range from simple letters to multi-page documents depending on boss, instructor, or client requirements."
+    ],
+    [
+        "How does writing a progress report benefit the project team itself (beyond informing the investor)?",
+        "It lets them skip remaining tasks",
+        "It forces them to establish a work schedule to finish the project on time",
+        "It guarantees extra funding without working",
+        "It removes all contract deadlines",
+        "",
+        "2",
+        "One key goal of progress reports is forcing the team to establish and follow a realistic work schedule."
+    ],
+    [
+        "If you encounter risks during a project, you should hide them in a progress report so the investor does not worry.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "2",
+        "False. Progress reports must transparently address evident risks and explain how you plan to control them."
+    ],
+    [
+        "In a progress report, describing the original solution includes mentioning the tasks involved and planned completion dates.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "1",
+        "True. Describing the original solution reviews the agreed tasks and planned target dates for completing each task."
+    ],
+    [
+        "Feasibility reports and recommendation reports are often used synonymously because:",
+        "They evaluate budgets without using criteria",
+        "Both define a problem and objectively evaluate solutions based on a set of criteria",
+        "Both are creative marketing documents",
+        "Neither includes a Conclusion section",
+        "",
+        "2",
+        "Both share the same objective evaluation process; they differ mainly in whether one solution (feasibility) or several (recommendation) are assessed."
+    ],
+    [
+        "In a Recommendation Report (Outline 8.2), the 'Data' subsection for each criterion provides findings for:",
+        "Only the writer's favorite option",
+        "Each candidate solution being compared",
+        "Only the rejected options",
+        "Unrelated industry competitors",
+        "",
+        "2",
+        "A recommendation report provides data and interpretation for EVERY candidate solution under each criterion."
+    ],
+    [
+        "In the 'Explanation' subsection under each criterion in a feasibility report, the writer must state:",
+        "Their personal opinion of the vendor",
+        "The criterion, why it was selected, and how it is used",
+        "The bibliography of the whole report",
+        "Only the final winning recommendation",
+        "",
+        "2",
+        "Criterion explanation defines the criterion, justifies why it was chosen, and explains how it is applied."
+    ],
+    [
+        "In the 'Summary' part of the Conclusion in Outline 8.1 and 8.2, the writer should:",
+        "Introduce brand-new criteria not discussed before",
+        "Review the data and interpretations presented in the Discussion",
+        "Add personal testimonials",
+        "Remove all references to the original problem",
+        "",
+        "2",
+        "The Summary concisely reviews the data and interpretations gathered across the criteria."
+    ],
+    [
+        "Which section of a feasibility/recommendation report lists the sources and references used?",
+        "Scope",
+        "Documentation",
+        "Contact",
+        "Purpose",
+        "",
+        "2",
+        "In Outlines 8.1 and 8.2, Documentation lists the sources and references used."
+    ],
+    [
+        "Why do writers often struggle with Step 1 ('Define a problem that needs to be solved') of a feasibility report?",
+        "Because no problems exist in engineering",
+        "Because people are often solution-oriented and skip straight to the solution",
+        "Because criteria cannot be measured",
+        "Because appendices are too long",
+        "",
+        "2",
+        "Lecture 9 warns that writers are often solution-oriented and jump directly to solutions without clearly defining the problem."
+    ],
+    [
+        "What challenge does Lecture 9 highlight in Step 2 ('Identify one or more candidate solutions')?",
+        "There is never even one possible solution",
+        "Sometimes far more solutions exist than you have time or capability to evaluate",
+        "You are legally allowed to test only zero options",
+        "Candidate solutions cannot be described with data",
+        "",
+        "2",
+        "Narrowing down to a manageable number of viable candidate solutions can be challenging (e.g., choosing a computer from countless options)."
+    ],
+    [
+        "In Outline 8.2 (Recommendation Report), the final part of the Conclusion recommends:",
+        "Rejecting the entire problem",
+        "The best solution based on the conclusions",
+        "Skipping the evaluation criteria",
+        "Writing a resume instead",
+        "",
+        "2",
+        "A recommendation report concludes by recommending the single best solution supported by the comparative conclusions."
+    ],
+    [
+        "In a feasibility or recommendation report, the 'Contact' section provides contact information for readers seeking more details about the report.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "1",
+        "True. Both Outline 8.1 and Outline 8.2 include a Contact section right before Documentation."
+    ],
+    [
+        "A feasibility report evaluates solutions using subjective personal preferences rather than empirically testable parameters.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "2",
+        "False. Solutions are evaluated objectively using well-defined, often empirically testable criteria and parameters."
+    ],
+    [
+        "During the resume brainstorming activity in Lecture 10, which question is categorized under 'Questions about Employers'?",
+        "What are your main qualifications and strengths?",
+        "What are some of your professional goals?",
+        "What qualifications are most desired by employers in your field?",
+        "What type of work setting are you most interested in?",
+        "",
+        "3",
+        "Asking what qualifications employers desire focuses on researching the employer side of the job market."
+    ],
+    [
+        "Which hidden message pairs the resume trait 'Error free' with the candidate trait?",
+        "Overqualified",
+        "Attention to detail / Careful & Competent",
+        "Disorganized",
+        "Creative & Emotional",
+        "",
+        "2",
+        "An error-free resume signals to employers that the candidate is careful, competent, and attentive to detail."
+    ],
+    [
+        "Where on the page should contact information (the Header) be placed?",
+        "At the very bottom footer",
+        "At the top of the page",
+        "Hidden inside the Appendix",
+        "On the back side of the page",
+        "",
+        "2",
+        "The Header with name and professional contact details always goes at the top of the page."
+    ],
+    [
+        "Which of the following is an example of a strong 'fill-in-the-blank' instant objective statement pattern from Lecture 10?",
+        "'Give me any job that pays well.'",
+        "'To utilize my [qualifications, strengths, or skills] as a [position title]'",
+        "'I am looking for something interesting.'",
+        "'Please read my resume and call me.'",
+        "",
+        "2",
+        "One of the four instant objective patterns is: 'To utilize my [qualifications, strengths, or skills] as a [position title].'"
+    ],
+    [
+        "In the Education section of a resume, Lecture 10 recommends including GPA when it is at least:",
+        "1.5",
+        "2.0",
+        "3.0 (major or overall)",
+        "4.0 only",
+        "",
+        "3",
+        "Lecture 10 advises listing major or overall GPA if it is at least 3.0."
+    ],
+    [
+        "If you have a GPA of 3.062, what is the mistake described in Lecture 10?",
+        "Rounding down to 3.0",
+        "Listing 3.062 instead of rounding down to the nearest tenth (3.0)",
+        "Including the university name",
+        "Adding your graduation date",
+        "",
+        "2",
+        "Lecture 10 explicitly shows '3.0 not 3.062' (round down to the nearest tenth)."
+    ],
+    [
+        "Which of the following is an optional but useful link to include in the Header of an engineering resume?",
+        "Personal social media gossip page",
+        "LinkedIn or portfolio link, if relevant",
+        "National ID registry link",
+        "High school cafeteria menu",
+        "",
+        "2",
+        "Include a LinkedIn or professional portfolio link if relevant to the target engineering role."
+    ],
+    [
+        "Which of the following questions should a GOOD Objective Statement answer?",
+        "What is your favorite movie?",
+        "What position(s) are you applying for, what are your qualifications, and how can you help the company?",
+        "What is your marital status?",
+        "Why did you dislike your previous manager?",
+        "",
+        "2",
+        "A good objective clarifies target position, main qualifications, career goals, professional identity, and value to the company."
+    ],
+    [
+        "In the sample Engineering Header in Lecture 10, the candidate lists city and country (Alexandria, Egypt) rather than their full home street address.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "1",
+        "True. Keep headers concise by listing city and country without unnecessary full home street addresses."
+    ],
+    [
+        "A resume's Education section for a fresh graduate should include university and faculty, degree and specialization, graduation date, and relevant coursework.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "1",
+        "True. For fresh graduates, these academic details make the Education section strong and relevant."
+    ],
+    [
+        "In the 10-part structure of a research paper from Lecture 11, which section appears immediately after 'Body of the paper'?",
+        "Title",
+        "Abstract",
+        "Summary and future work",
+        "Related work",
+        "",
+        "3",
+        "Section 7 is Body of the paper, followed immediately by Section 8: Summary and future work."
+    ],
+    [
+        "In the example title 'The complexity of theorem proving procedures,' why is it considered a good title?",
+        "It is vague and poetic",
+        "It is short, specific, and contains searchable key phrases like 'complexity' and 'theorem proving'",
+        "It uses five obscure acronyms",
+        "It is 60 words long",
+        "",
+        "2",
+        "Good titles are concise, precise, free of obscure abbreviations, and packed with searchable key phrases."
+    ],
+    [
+        "Why is it important to include searchable key phrases in the Abstract of a research paper?",
+        "Because abstracts are often indexed in literature databases",
+        "To make the abstract longer than 500 words",
+        "To replace the need for a Title",
+        "To avoid citing any related work",
+        "",
+        "1",
+        "Abstracts are indexed in literature databases, so including key search phrases helps other researchers find the paper."
+    ],
+    [
+        "What should the Introduction of a research paper AVOID doing?",
+        "Stating the general area of interest",
+        "Introducing the problem",
+        "Repeating the abstract or making conflicting statements",
+        "Outlining the approach taken to solve the problem",
+        "",
+        "3",
+        "Lecture 11 explicitly warns: don't repeat the abstract and avoid conflicting statements in the Introduction."
+    ],
+    [
+        "According to Lecture 11, where can the 'Related work' section be placed?",
+        "Only on the back cover",
+        "Either as part of the Introduction section or at the end of the body of the paper",
+        "Inside the list of authors",
+        "Inside the Acknowledgements",
+        "",
+        "2",
+        "Related work can be integrated into the Introduction or placed at the end of the body."
+    ],
+    [
+        "In the example outline sentence ('In Section 2 we introduce...'), how should the word 'Section' be formatted?",
+        "All lowercase ('section')",
+        "Capitalized ('Section')",
+        "Always in italics",
+        "Always omitted",
+        "",
+        "2",
+        "Lecture 11 notes explicitly: 'note that Section is capitalized.'"
+    ],
+    [
+        "What is the typical structure of the body of a paper on THEORETICAL research?",
+        "Sales pitch, cost volume, and resume",
+        "Basic definitions, description of a new algorithm, sequence of theorems with proofs/sketches, and applications/consequences",
+        "Hardware photos only",
+        "Meeting minutes and schedule",
+        "",
+        "2",
+        "Theoretical research papers typically cover basic definitions, new algorithms, theorems/proofs, and applications/consequences."
+    ],
+    [
+        "What is the typical structure of a computer science paper on APPLIED research?",
+        "Architecture of a new system, description, and finally evaluation",
+        "Poetry, metaphor, and conclusion",
+        "Title, abstract, and references only",
+        "Funding request and budget",
+        "",
+        "1",
+        "Applied CS research papers typically present system architecture, detailed description, and evaluation."
+    ],
+    [
+        "What does 'Top-down Design' mean in the writing hints of Lecture 11?",
+        "Writing the last paragraph first",
+        "Starting with an outline, then filling in the details",
+        "Skipping the outline completely",
+        "Editing diagrams before choosing a topic",
+        "",
+        "2",
+        "Top-down design starts with a clear outline and then fills in the details systematically."
+    ],
+    [
+        "Failure to give credit to related prior work can result in a poor evaluation and hurt your paper's chances of acceptance.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "1",
+        "True. Proper credit in Related Work is essential to avoid bad evaluations and establish originality."
+    ],
+    [
+        "According to Lecture 12, how do some universities distinguish between a 'thesis' and a 'dissertation'?",
+        "A thesis is for bachelor's/master's degrees and a dissertation for doctorates (though some reverse the terms)",
+        "A thesis is always 1 page; a dissertation is always 10 pages",
+        "A thesis never includes references",
+        "A dissertation is only for high school students",
+        "",
+        "1",
+        "Depending on the country/university, 'thesis' typically refers to bachelor's/master's work and 'dissertation' to doctoral work (or vice versa)."
+    ],
+    [
+        "Which of the following is a component of the 'General Structure' of a thesis listed in Lecture 12?",
+        "Cost volume",
+        "Table of contents",
+        "Resume header",
+        "Emergency shut-down procedure",
+        "",
+        "2",
+        "The general thesis structure includes Title page, Abstract, Table of contents, Body chapters, and Bibliography/References."
+    ],
+    [
+        "In the Body of a thesis, which chapter explains how the research was designed and why specific research methods were chosen?",
+        "Literature Review",
+        "Methodology chapter",
+        "Title page",
+        "Abstract",
+        "",
+        "2",
+        "The Methodology chapter explains the research design and justifies why the chosen methods were used."
+    ],
+    [
+        "In the 'Materials & Method' guidelines, what should be verified about a questionnaire or research tool?",
+        "Its font color",
+        "How it was developed, plus validity and reliability checks",
+        "Whether it rhymes",
+        "Its printing cost",
+        "",
+        "2",
+        "Tools must explain development history along with validity/reliability checks and proposed data analysis."
+    ],
+    [
+        "Which question is asked during 'Data Analysis & Presentation' in a thesis?",
+        "What is the author's favorite color?",
+        "Have the hypotheses been tested, and is the level/form of analysis appropriate for the data?",
+        "How many pages are in the bibliography?",
+        "Were metaphors used in the abstract?",
+        "",
+        "2",
+        "Data Analysis checks dataset selection basis, hypothesis testing, alignment with research questions, and appropriateness of analysis."
+    ],
+    [
+        "In 'Final Analysis' of a thesis, which of the following demonstrates a substantive original contribution?",
+        "Development of new theory or methodology, new body of knowledge, or proposal of new policy/practice",
+        "Copying an existing textbook chapter",
+        "Leaving out the Literature Review",
+        "Using the smallest font possible",
+        "",
+        "1",
+        "Substantive originality can be demonstrated through new theory/methodology, original knowledge, or proposed new policy/practice."
+    ],
+    [
+        "Which formatting elements must be checked in 'The Written Thesis'?",
+        "Only the cover image",
+        "Paper type/size/color, font/size, format, page numbers, layout, order of components, and citation style",
+        "Only spelling of the author's name",
+        "Only the number of charts",
+        "",
+        "2",
+        "Thesis formatting covers paper specs, font/size, layout, page numbers, component order, and citation style."
+    ],
+    [
+        "Which of the following is listed as a characteristic of a POOR thesis?",
+        "Clear alignment between objectives and conclusions",
+        "Lack of novelty/originality, coherence, understanding of theory, substantive data, or well-structured argument",
+        "Comprehensive and concise literature review",
+        "Proper calibration of instruments",
+        "",
+        "2",
+        "A poor thesis exhibits lack of novelty, coherence, theoretical understanding, substantive data, or structured argument."
+    ],
+    [
+        "In a thesis, the 'Literature Review' should address conflicting or controversial issues in current research.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "1",
+        "True. Lecture 12 specifies that a Literature Review should summarize knowledge, identify gaps, and address conflicting/controversial issues."
+    ],
+    [
+        "In a thesis Abstract, equations and mathematical expressions should be maximized for readability.",
+        "True",
+        "False",
+        "",
+        "",
+        "",
+        "2",
+        "False. Keep both references and equations/mathematical expressions to a minimum in a thesis abstract."
+    ]
+];
+
 export const data_tw_mid = [
     [
         "Which of the following is NOT considered acceptable in scientific publishing?",

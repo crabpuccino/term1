@@ -3009,12 +3009,24 @@ export const data_stat_mid = [
 
 export const data_tw_final = [
     [
+        "Mark's assignment contains the following passage. As long ago as 1963, Martin Luther King lamented that African Americans were still living \"on a lonely island of poverty in the midst of a vast ocean of material prosperity\" 1. For many, little has changed except that they have now been joined by another minority group 2. The 2010 census data in Table 1 clearly shows the gap between black and Hispanic Americans on one hand, and their white and Asian countrymen on the other 3. Table 1: US poverty rates by racial group in 2010. 4 (Black: 27.4%, Hispanic: 26.6%, Asian: 12.1%, White: 10%). At which of the four points are citations needed?",
+        "Points 1 & 2",
+        "Points 1 & 4",
+        "Point 2 & 4",
+        "All points",
+        "",
+        "2",
+        "Point 1 is a direct quotation from Martin Luther King, and Point 4 is a table presenting census data; both require citations. Points 2 and 3 are general commentary/references to the table."
+    ],
+    [
         "In laboratory report, both quantitative and qualitative data should be presented.",
         "True",
         "False",
         "",
         "",
-        "1"
+        "",
+        "1",
+        "Laboratory reports should present both quantitative (numerical measurements) and qualitative (descriptive observations) data to give a complete picture of the experiment."
     ],
     [
         "In the feasibility report, the criteria used in the evaluation may be equally weighted.",
@@ -3022,7 +3034,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "1"
+        "",
+        "1",
+        "In a feasibility report, evaluation criteria can be equally weighted or assigned different weights depending on their relative importance."
     ],
     [
         "Which of the following is the form of extension used in the following technical definition? A resistor is a passive two-terminal electrical component that implements electrical resistance as a circuit element. High-power resistors can be used as part of motor controls in power distribution systems, while variable resistors can be used to adjust circuit elements (such as a volume control or a lamp dimmer), or as sensing devices for heat, light, humidity, force, or chemical activity.",
@@ -3030,7 +3044,9 @@ export const data_tw_final = [
         "Process",
         "Cause and effect",
         "Classification",
-        "1"
+        "",
+        "1",
+        "The definition explains the term further by giving specific examples of how resistors are used (motor controls, volume control, lamp dimmer, sensors)."
     ],
     [
         "An applicant who has no volunteer work experience thinks that it will be important to the organization where he is applying. On his résumé, he should",
@@ -3038,7 +3054,9 @@ export const data_tw_final = [
         "include the names of several non-profit organizations where he plans to volunteer.",
         "name an organization and provide dates when he volunteered.",
         "None of them",
-        "4"
+        "",
+        "4",
+        "An applicant should never lie about volunteer experience, apologize for lacking it, or list future plans as experience on a résumé."
     ],
     [
         "Which of the following is not right about visuals in mechanism description?",
@@ -3046,7 +3064,9 @@ export const data_tw_final = [
         "Include visuals that add to the description and specifically relate to the text discussion.",
         "Use visuals with moderate complexity.",
         "Use a visual which does not require any writing about it in the text.",
-        "4"
+        "",
+        "4",
+        "Visuals in a mechanism description must always be referenced and discussed in the text rather than standing alone without explanation."
     ],
     [
         "For expert audience, you may need to sacrifice desired precision in your definition to achieve the required level of communication.",
@@ -3054,7 +3074,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "2"
+        "",
+        "2",
+        "False. You may sacrifice desired precision for a non-expert or general audience, not for an expert audience who expects full technical accuracy."
     ],
     [
         "Which of these is not listed in the introduction of technical description of a process?",
@@ -3062,7 +3084,9 @@ export const data_tw_final = [
         "Overall function",
         "List of major steps",
         "Relation between steps",
-        "1"
+        "",
+        "1",
+        "The introduction of a process description gives the overall function, list of major steps, and relation between steps, not the definition of a mechanism."
     ],
     [
         "You copy a passage from a book into your paper, and you change some of the wording around. You cite the source at the end of the passage and again in the reference list. This is a type of plagiarism.",
@@ -3070,7 +3094,9 @@ export const data_tw_final = [
         "No",
         "",
         "",
-        "1"
+        "",
+        "1",
+        "Changing only a few words while copying the structure of a passage (patchwriting) is still plagiarism, even if you cite the source."
     ],
     [
         "Your professor requires you to use five sources, but you found one article that cites a lot of different articles within it. Rather than finding and reading the original articles, it is acceptable for you to use the information from five of the sources that you found in the one article.",
@@ -3078,7 +3104,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "2"
+        "",
+        "2",
+        "False. You should find, read, and cite the original primary sources rather than relying solely on secondary citations inside one article."
     ],
     [
         "Last semester you spent a great deal of time researching a topic for a class and wrote an involved paper on the topic. The next semester, a different instructor asks you to write a similar paper. You turn in the same exact paper for the new class, without mentioning that it is the same paper that you have already turned in. This is a type of plagiarism.",
@@ -3086,7 +3114,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "1"
+        "",
+        "1",
+        "Turning in the exact same paper previously submitted for another class without disclosing it is self-plagiarism."
     ],
     [
         "Bullet points should be used to list all your responsibilities in writing a resume.",
@@ -3094,7 +3124,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "1"
+        "",
+        "1",
+        "Bullet points make responsibilities and achievements scannable and easy for employers to read on a résumé."
     ],
     [
         "In writing a technical definition, the proper classification for the term",
@@ -3102,7 +3134,9 @@ export const data_tw_final = [
         "should be too general to be suitable for all terms",
         "should be a general category in which the term fits.",
         "None of them",
-        "3"
+        "",
+        "3",
+        "The classification (genus) places the term into a general category to which it belongs before differentiating it from other items in that category."
     ],
     [
         "In writing a progress report, you typically need to do the following:",
@@ -3110,7 +3144,9 @@ export const data_tw_final = [
         "provide only the overall assessment in terms of how the job done so far within the time frame and cost constraints of the original proposal",
         "review the original problem, describe the original solution, and evaluate how well you are doing so far",
         "All of them",
-        "3"
+        "",
+        "3",
+        "A progress report typically reviews the original problem, describes the original solution, and evaluates progress made so far."
     ],
     [
         "In informal proposals, the cost part should include both fiscal and time requirements.",
@@ -3118,7 +3154,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "1"
+        "",
+        "1",
+        "In informal proposals, the cost section generally covers both financial (fiscal) expenses and time/schedule requirements."
     ],
     [
         "Three students have a graded assignment to do as a group. They agreed on who will do each section. When the teacher hands back corrected assignments, he informs these students that he found plagiarism in their work. Two of the students argue that the plagiarized passages are all in the section written by the third student and that they were unaware plagiarism had occurred. Can these two students be accused of plagiarism?",
@@ -3126,7 +3164,9 @@ export const data_tw_final = [
         "No",
         "",
         "",
-        "1"
+        "",
+        "1",
+        "In group assignments, all members share collective responsibility for the submitted work, including verifying that it is free of plagiarism."
     ],
     [
         "Unsolicited proposals are the proposals that no one has asked for, even with a small chance of being accepted.",
@@ -3134,7 +3174,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "1"
+        "",
+        "1",
+        "Unsolicited proposals are initiated by the proposer without a request from the recipient, which typically results in a lower chance of acceptance."
     ],
     [
         "Employers will be MOST likely to reject résumés that.......",
@@ -3142,7 +3184,9 @@ export const data_tw_final = [
         "do not include the name of the company the person is applying to.",
         "contain grammatical or spelling errors.",
         "present experience and credentials in reverse chronological order",
-        "3"
+        "",
+        "3",
+        "Grammatical and spelling errors signal carelessness and are one of the most common reasons employers reject résumés."
     ],
     [
         "Formal proposals typically include the following five volumes.........",
@@ -3150,7 +3194,9 @@ export const data_tw_final = [
         "Resource volume, Work volume, Management volume, cost volume, and Contact volume",
         "Executive summary, Technical volume, Management volume, Cost volume, and Resource volume",
         "None of them",
-        "3"
+        "",
+        "3",
+        "The five standard volumes of a formal proposal are the Executive Summary, Technical Volume, Management Volume, Cost Volume, and Resource Volume."
     ],
     [
         "Which of the following is not right about the cover letter in writing proposals?",
@@ -3158,7 +3204,9 @@ export const data_tw_final = [
         "It does not substitute the cover title page.",
         "It ensures that the proposal gets to the right place and is considered in the proper context.",
         "It specifies title, addressed problem, recipient, and contacts",
-        "1"
+        "",
+        "1",
+        "The cover letter accompanies the proposal as a separate transmittal document and is not considered an internal part of the proposal body itself."
     ],
     [
         "One of the main parts of the resume that includes the address and date is.........",
@@ -3166,7 +3214,9 @@ export const data_tw_final = [
         "Heading",
         "Greeting",
         "Body",
-        "2"
+        "",
+        "2",
+        "The heading of a résumé/letter contains contact details, address, and date."
     ],
     [
         "Which of the following should not be included in progress reports?",
@@ -3174,7 +3224,9 @@ export const data_tw_final = [
         "Providing the overall assessment in terms of how the job done so far within the time frame and cost constraints of the original proposal.",
         "Providing new and different solutions to the problem.",
         "All of them should be included.",
-        "3"
+        "",
+        "3",
+        "Progress reports evaluate progress on the agreed solution; they do not introduce new and different solutions to the problem."
     ],
     [
         "Information provided in your essay must be referenced in all of the following cases except",
@@ -3182,7 +3234,9 @@ export const data_tw_final = [
         "When the information describes common knowledge.",
         "When the information or idea that you are recording is disputed within the discipline.",
         "All of them should be referenced",
-        "2"
+        "",
+        "2",
+        "Common knowledge (facts widely known and undisputed) does not require a citation."
     ],
     [
         "Which of these sections of the informal proposal contain the major tasks that will be performed to implement the proposed solution?",
@@ -3190,7 +3244,9 @@ export const data_tw_final = [
         "Discussion",
         "Resources",
         "None of them",
-        "2"
+        "",
+        "2",
+        "In an informal proposal, the Discussion section outlines the major tasks and approach used to implement the proposed solution."
     ],
     [
         "Laboratory reports are documents written to present information that relates to the controlled testing of a hypothesis.",
@@ -3198,7 +3254,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "1"
+        "",
+        "1",
+        "Laboratory reports document the design, procedure, and results of controlled hypothesis testing."
     ],
     [
         "Which of the following is the form of extension used in the following technical definition? A supercomputer is a computer with a high level of performance as compared to a general-purpose computer. The performance of a supercomputer is commonly measured in floating-point operations per second (FLOPS) instead of million instructions per second (MIPS). Supercomputers can perform over 10^11 FLOPS, while desktop computers have performance in the range of hundreds of Giga FLOPS to tens of Tera FLOPS",
@@ -3206,7 +3264,9 @@ export const data_tw_final = [
         "Comparison and contrast",
         "Cause and effect",
         "Etymology",
-        "2"
+        "",
+        "2",
+        "The definition compares and contrasts the performance and measurement units (FLOPS vs. MIPS) of supercomputers with general-purpose/desktop computers."
     ],
     [
         "Select the best answer concerning the following table (Table 3.1: Comparison of sensors used in SLAM), which is taken from a technical report?",
@@ -3214,7 +3274,9 @@ export const data_tw_final = [
         "No supporting references were given in the comparisons",
         "The table caption is recommended to appear above the table",
         "Both (B) and (C) are correct",
-        "4"
+        "",
+        "4",
+        "The table lacks supporting references for its sensor comparison claims, and in technical writing table captions belong above the table rather than below it."
     ],
     [
         "Cover letters are submitted with proposals when the recipient is an external person.",
@@ -3222,7 +3284,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "1"
+        "",
+        "1",
+        "Cover letters (letters of transmittal) are used when submitting a proposal to an external recipient."
     ],
     [
         "Data interpretation is a part of both feasibility and recommendation reports.",
@@ -3230,7 +3294,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "1"
+        "",
+        "1",
+        "Both feasibility reports and recommendation reports analyze and interpret collected data to support their conclusions."
     ],
     [
         "Acme purchased the Otto 24' laminator currently being used at the Melville plant. This machine uses three sets of hydraulic cylinders to exert 800 psi as the laminated top exits the gluer and enters the press area. Leaks in the existing system are a constant problem. In what part of a proposal can this be found?",
@@ -3238,7 +3304,9 @@ export const data_tw_final = [
         "Introduction.",
         "Statement of work.",
         "Approach.",
-        "2"
+        "",
+        "2",
+        "Background information about the existing equipment and the current problem belongs in the Introduction of a proposal."
     ],
     [
         "Which of the following should not be included in a Resume?",
@@ -3246,7 +3314,9 @@ export const data_tw_final = [
         "Your skills, qualifications and experience.",
         "Details of problems you had with your employers in the past.",
         "Your interest or knowledge in the organization.",
-        "3"
+        "",
+        "3",
+        "Negative details about past conflicts or problems with previous employers should never be included on a résumé."
     ],
     [
         "Which of the following requires proper citation?",
@@ -3254,7 +3324,9 @@ export const data_tw_final = [
         "When I refer to my own papers that I have previously written.",
         "None of them",
         "",
-        "2"
+        "",
+        "2",
+        "Referring to your own previously published or submitted papers requires proper citation to avoid self-plagiarism."
     ],
     [
         "To avoid any ethical questions when you are using altered images, always indicate to your reader that the images are altered.",
@@ -3262,7 +3334,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "1"
+        "",
+        "1",
+        "Always disclose when images have been altered to maintain transparency and avoid ethical violations."
     ],
     [
         "As the one moves up the Ladder of Abstraction, the definition becomes",
@@ -3270,7 +3344,9 @@ export const data_tw_final = [
         "more accurate but vague",
         "less precise and increasingly vague.",
         "None of them",
-        "3"
+        "",
+        "3",
+        "Moving up the Ladder of Abstraction makes a term broader, less precise, and increasingly vague."
     ],
     [
         "The goal of technical writing is to be creative, or interesting, or to employ powerful metaphors.",
@@ -3278,7 +3354,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "2"
+        "",
+        "2",
+        "False. Technical writing aims to be clear, accurate, objective, and concise—not creative or filled with metaphors."
     ],
     [
         "A business would most likely write a request for proposal to",
@@ -3286,7 +3364,9 @@ export const data_tw_final = [
         "attract new clients.",
         "renovate offices",
         "interview job candidates.",
-        "3"
+        "",
+        "3",
+        "A company writes a Request for Proposal (RFP) to invite external vendors to bid on a project such as renovating offices."
     ],
     [
         "Conceptual process descriptions discuss the steps of a process, where these steps do not involve a physical mechanism.",
@@ -3294,7 +3374,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "1"
+        "",
+        "1",
+        "Conceptual process descriptions explain abstract or non-physical steps (e.g., an algorithm or workflow) that do not rely on a physical mechanism."
     ],
     [
         "Which of these must never be a basis for a technical report?",
@@ -3302,7 +3384,9 @@ export const data_tw_final = [
         "Tests",
         "Personal prejudices",
         "Experiments",
-        "3"
+        "",
+        "3",
+        "Technical reports must be grounded in facts, tests, and experiments—never personal prejudices or biases."
     ],
     [
         "All of the following are the characteristics of technical writing except",
@@ -3310,7 +3394,9 @@ export const data_tw_final = [
         "Technical writing depends on symbols to precisely describe quantities.",
         "Technical writing is grammatically and stylistically correct.",
         "All of them are characteristics for technical writing",
-        "4"
+        "",
+        "4",
+        "All three listed statements (accurate/documented info, symbols for quantities, correct grammar/style) are core characteristics of technical writing."
     ],
     [
         "In writing feasibility reports and recommendation reports, we should not define the problem to be solved.",
@@ -3318,7 +3404,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "2"
+        "",
+        "2",
+        "False. Clearly defining the problem to be solved is an essential first step in both feasibility and recommendation reports."
     ],
     [
         "Omar copy-pastes a few sentences from a website into his work. Since the website mentions no author, publisher, or date, Khalil may use the content without needing to use quotes (\"\") or give a reference for the website.",
@@ -3326,7 +3414,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "2"
+        "",
+        "2",
+        "False. Even when a web source lacks an author, publisher, or date, copying its text without quotation marks and a citation is plagiarism."
     ],
     [
         "Which of the following is not right about formal proposals?",
@@ -3334,7 +3424,9 @@ export const data_tw_final = [
         "They are evaluated in an extremely competitive environment.",
         "Winning or losing is not based on the credibility of the proposing organization.",
         "All of them right",
-        "3"
+        "",
+        "3",
+        "Winning or losing a formal proposal heavily depends on the credibility and track record of the proposing organization."
     ],
     [
         "\"Requires all crews to attend a general safety meeting every six months to review safety policies and procedures.\" In which part of a feasibility report could this statement be placed?",
@@ -3342,7 +3434,9 @@ export const data_tw_final = [
         "Recommendations & Conclusion",
         "Background statement",
         "Criterion explanation",
-        "2"
+        "",
+        "2",
+        "Specific action directives like requiring safety meetings belong in the Recommendations & Conclusion section of a feasibility report."
     ],
     [
         "The parts of the mechanism's description are listed in the introduction in the order that they will be discussed in the conclusion.",
@@ -3350,7 +3444,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "2"
+        "",
+        "2",
+        "False. The parts listed in the introduction are discussed in the body/discussion section, not in the conclusion."
     ],
     [
         "Generator, transmission, and distribution can be the parts of a mechanism.",
@@ -3358,7 +3454,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "1"
+        "",
+        "1",
+        "Yes, a system can be broken down into functional sub-parts (generator, transmission, distribution) in a mechanism description."
     ],
     [
         "\"The experiment succeeded in showing that temperature and pressure for an ideal gas at constant volume and mass follow the relation of the ideal gas equation.\" In a laboratory report this paragraph is most likely to be found in the.........",
@@ -3366,7 +3464,9 @@ export const data_tw_final = [
         "Background information",
         "Analysis and discussion",
         "None of them (conclusion)",
-        "4"
+        "",
+        "4",
+        "Summarizing whether the experiment succeeded in verifying a relationship (like the ideal gas law) belongs in the Conclusion (None of the listed options)."
     ],
     [
         "A qualifier is used to add further information to technical definitions when",
@@ -3374,7 +3474,9 @@ export const data_tw_final = [
         "the term has more than one meaning in different contexts.",
         "describing the overall function or purpose",
         "narrowing the meaning of the term to just one possibility within the class.",
-        "2"
+        "",
+        "2",
+        "A qualifier clarifies or restricts a term's meaning when the term can have different meanings across different contexts."
     ],
     [
         "In a progress report, you should avoid being overly optimistic or pessimistic.",
@@ -3382,7 +3484,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "1"
+        "",
+        "1",
+        "Progress reports should be realistic and objective—avoiding exaggerated optimism or undue pessimism."
     ],
     [
         "Which of the following statements give correct information about formal proposals?",
@@ -3390,7 +3494,9 @@ export const data_tw_final = [
         "Cost volume is generally written by a team of experts in management theory",
         "Management volume is written by human resource (HR) experts, who are responsible for hiring people with the necessary skills.",
         "None of them",
-        "4"
+        "",
+        "4",
+        "None of the statements are accurate: executive summaries are written by senior decision makers/management, cost volumes by finance/accounting experts, and management volumes by project managers."
     ],
     [
         "The primary focus in writing a mechanism description is on the mechanism's function and how the parts work together.",
@@ -3398,7 +3504,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "1"
+        "",
+        "1",
+        "A mechanism description focuses on what the mechanism is, its physical attributes/parts, its function, and how the parts work together."
     ],
     [
         "Which of the following is not a goal for writing progress report?",
@@ -3406,7 +3514,9 @@ export const data_tw_final = [
         "Convince the audience that you are making progress",
         "Request assistance or guidance for any problems you faced",
         "All of them are goals for progress report",
-        "4"
+        "",
+        "4",
+        "All three items—reporting development, convincing the audience of progress, and requesting guidance—are goals of a progress report."
     ],
     [
         "The act of plagiarism includes hiding the truth with ambiguity.",
@@ -3414,7 +3524,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "1"
+        "",
+        "1",
+        "Hiding the truth or obscuring sources through ambiguity is considered a form of plagiarism."
     ],
     [
         "In a progress report, tasks remaining are not mentioned, where only completed tasks are followed up.",
@@ -3422,7 +3534,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "2"
+        "",
+        "2",
+        "False. A progress report covers completed work, work in progress, and tasks remaining."
     ],
     [
         "[Missing text in scan - related to formal proposal volumes]",
@@ -3430,7 +3544,9 @@ export const data_tw_final = [
         "Executive summary.",
         "Technical volume.",
         "None of them",
-        "4"
+        "",
+        "4",
+        "The Resource Volume details the human and physical resources (none of the listed options match)."
     ],
     [
         "The ... section in lab report should provide the answers for questions given in the lab procedure",
@@ -3438,7 +3554,9 @@ export const data_tw_final = [
         "Introduction",
         "Analysis and discussion",
         "None of them",
-        "3"
+        "",
+        "3",
+        "The Analysis and Discussion section interprets the experimental results and answers questions posed in the lab procedure."
     ],
     [
         "A ........ provides detailed analysis and data regarding both the human and the physical resources required to implement the proposed solution.",
@@ -3446,7 +3564,9 @@ export const data_tw_final = [
         "Management volume",
         "Technical volume",
         "None of them.",
-        "4"
+        "",
+        "4",
+        "The Resource Volume provides detailed analysis of human and physical resources (none of the listed options)."
     ],
     [
         ".... describes either the steps in the operation of a mechanism or the steps of a conceptual process.",
@@ -3454,7 +3574,9 @@ export const data_tw_final = [
         "Process description",
         "Mechanism description",
         "Feasibility report",
-        "2"
+        "",
+        "2",
+        "A process description explains the sequential steps of either a mechanism's operation or a conceptual process."
     ],
     [
         ".......... is a document written prior to conducting the laboratory experiment.",
@@ -3462,7 +3584,9 @@ export const data_tw_final = [
         "Feasibility report",
         "informal report",
         "None of them",
-        "4"
+        "",
+        "4",
+        "A pre-lab report is the document written before conducting a laboratory experiment (none of the listed options)."
     ],
     [
         "Seeking a position of IT Manager to put 5 years of learnings into use to help the business meet strategic and operational goals by identifying opportunities to deploy new technology. Possess expertise in networking and hardware, superior technical aptitude, and proven ability to manage complex tasks. Is this a Good Objective Statement?",
@@ -3470,7 +3594,9 @@ export const data_tw_final = [
         "No",
         "",
         "",
-        "1"
+        "",
+        "1",
+        "Yes, it is a focused, specific objective statement highlighting relevant experience, skills, and how the candidate can benefit the employer."
     ],
     [
         "Which of the following should not be included in laboratory reports?",
@@ -3478,7 +3604,9 @@ export const data_tw_final = [
         "Write in third person (avoid using the words \"I\" or \"we\".",
         "Support statements with data from your experiment",
         "All of them should be included.",
-        "1"
+        "",
+        "1",
+        "Laboratory reports are typically written in the past tense to describe procedures already performed and observations recorded."
     ],
     [
         "Which of the following is not right about laboratory report?",
@@ -3486,7 +3614,9 @@ export const data_tw_final = [
         "It shows how the variables were controlled, and what the resulting data show.",
         "In its purest form, laboratory report is a research-oriented document.",
         "All of them are right.",
-        "4"
+        "",
+        "4",
+        "All three statements accurately describe the nature and focus of a laboratory report."
     ],
     [
         "Mike's boss said he included unnecessary information in his progress report. Analyze Mike's section headings below and determine the one he could appropriately eliminate.",
@@ -3494,7 +3624,9 @@ export const data_tw_final = [
         "Duties of Team Members",
         "Issues with the Timeline",
         "Progress Made",
-        "1"
+        "",
+        "1",
+        "Project fees are normally addressed in the proposal or invoice rather than being a standard section of a routine progress report."
     ],
     [
         "While giving a definition to a technical term, we use an extension\"....\" to list the steps of a procedure.",
@@ -3502,7 +3634,9 @@ export const data_tw_final = [
         "classification",
         "exemplification",
         "None of them",
-        "4"
+        "",
+        "4",
+        "Listing the steps of a procedure uses the 'process' form of extension (none of the listed options)."
     ],
     [
         "The use of many references in a technical report indicates the low experience of the technical writer.",
@@ -3510,7 +3644,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "2"
+        "",
+        "2",
+        "False. Using well-chosen, relevant references shows thorough research and credibility, not low experience."
     ],
     [
         "Progress report is written once during the project period.",
@@ -3518,7 +3654,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "2"
+        "",
+        "2",
+        "False. Progress reports are written periodically (e.g., weekly, monthly, or at milestones) throughout a project."
     ],
     [
         "You are guilty of plagiarism if you...........",
@@ -3526,7 +3664,9 @@ export const data_tw_final = [
         "Make use of the works of others to support your own arguments.",
         "Examine the ideas of others to help you shape your own thoughts or views on a particular issue.",
         "All of them",
-        "1"
+        "",
+        "1",
+        "Plagiarism is using someone else's work or ideas and presenting them as your own without proper credit."
     ],
     [
         "In technical reports, conclusions and judgments may be written based on simulation results.",
@@ -3534,7 +3674,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "1"
+        "",
+        "1",
+        "Technical reports may validly draw conclusions and judgments from well-documented simulation results."
     ],
     [
         "The conclusions of feasibility reports are usually used to promote ideas and sell goods and services.",
@@ -3542,7 +3684,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "2"
+        "",
+        "2",
+        "False. Feasibility reports objectively evaluate whether an option is viable; proposals are used to promote ideas and sell goods/services."
     ],
     [
         "Conclusions in feasibility reports are based on .....",
@@ -3550,7 +3694,9 @@ export const data_tw_final = [
         "data and interpretations",
         "exerted efforts",
         "All of them",
-        "2"
+        "",
+        "2",
+        "Conclusions in feasibility reports must be supported by objective data and sound interpretations."
     ],
     [
         "The students work together in their papers. When they turn them in, they find a 35% match. Their professors will find that...",
@@ -3558,7 +3704,9 @@ export const data_tw_final = [
         "only the student to submit his paper last is guilty of plagiarism",
         "regardless of intent, the students have committed plagiarism",
         "the students have committed plagiarism if evidence of the intent to plagiarize can be established",
-        "3"
+        "",
+        "3",
+        "Plagiarism is judged objectively based on uncredited copying/overlap regardless of whether the students intended to plagiarize."
     ],
     [
         "An employee from Merlin's Beard, which produces cauldrons for witches and wizards, writes a proposal suggesting that the company should expand its products and begin producing and selling magic wands. This represents",
@@ -3566,7 +3714,9 @@ export const data_tw_final = [
         "Solicited proposal",
         "Formal proposal",
         "None of them",
-        "1"
+        "",
+        "1",
+        "The proposal was initiated by the employee without being requested by the company, making it an unsolicited proposal."
     ],
     [
         "The ... is a plagiarism checker website.",
@@ -3574,7 +3724,9 @@ export const data_tw_final = [
         "Turnitin.com",
         "Grammarly.com",
         "A and B",
-        "4"
+        "",
+        "4",
+        "Both plagiarism.com and Turnitin.com (A and B) are plagiarism-checking websites."
     ],
     [
         "Laura decided to embed a video clip from Youtube into one of her oral presentation slides. Does she need to acknowledge the source with a citation?",
@@ -3582,7 +3734,9 @@ export const data_tw_final = [
         "No, Youtube is open access.",
         "None of them.",
         "",
-        "1"
+        "",
+        "1",
+        "Yes, a YouTube video is another creator's intellectual work and must be cited."
     ],
     [
         "Where is a bibliography found in a report?",
@@ -3590,7 +3744,9 @@ export const data_tw_final = [
         "At the beginning of the report",
         "At the end of the report",
         "None of them",
-        "3"
+        "",
+        "3",
+        "A bibliography (or reference list) is always placed at the end of a report."
     ],
     [
         "Classification involves narrowing the meaning of the term to just one possibility within the class.",
@@ -3598,7 +3754,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "2"
+        "",
+        "2",
+        "False. Placing a term in a general category is classification; narrowing its meaning to one possibility is the role of a qualifier/differentiation."
     ],
     [
         "Of the following, which is the best way to avoid plagiarism?",
@@ -3606,7 +3764,9 @@ export const data_tw_final = [
         "Put other people's ideas into your own words and write them as if they are your own ideas.",
         "Do not use other people's research or ideas in your paper.",
         "Make sure that most of your paper is based on cited quotations from other people.",
-        "1"
+        "",
+        "1",
+        "Rephrasing ideas completely in your own words while citing the original source is the proper way to avoid plagiarism."
     ],
     [
         "A bank accountant sends to the bank director a letter suggesting an increase in the daily working duration to be 10 hours instead of 8 hours. This represents",
@@ -3614,7 +3774,9 @@ export const data_tw_final = [
         "Solicited proposal",
         "Formal proposal",
         "None of them",
-        "1"
+        "",
+        "1",
+        "Because the bank director did not request this suggestion, the accountant's letter is an unsolicited proposal."
     ],
     [
         "Which of the following is not right about informal proposals?",
@@ -3622,7 +3784,9 @@ export const data_tw_final = [
         "Directed to a limited problem for which a straightforward solution exists",
         "A short document of limited scope",
         "All of them are right",
-        "4"
+        "",
+        "4",
+        "All three statements accurately describe informal proposals: written by individuals, targeting a limited problem, and short in scope."
     ],
     [
         "Creative writing is a form of writing that expresses writer's feelings, emotions, experiences, ideas or thoughts obtained at a conscious or subconscious level.",
@@ -3630,7 +3794,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "1"
+        "",
+        "1",
+        "Creative writing expresses personal feelings, emotions, experiences, and imagination."
     ],
     [
         "While giving a definition to a technical term, an extension \".....\" is used to trace the results.",
@@ -3638,7 +3804,9 @@ export const data_tw_final = [
         "process",
         "exemplification",
         "None of them",
-        "4"
+        "",
+        "4",
+        "Tracing results or reasons uses the 'cause and effect' form of extension (none of the listed options)."
     ],
     [
         "To paraphrase properly, you need to",
@@ -3646,7 +3814,9 @@ export const data_tw_final = [
         "Put quotation marks around the text and cite it.",
         "Use only the idea from the text without citing it.",
         "Summarize the text in your own words and cite it",
-        "4"
+        "",
+        "4",
+        "Proper paraphrasing requires summarizing/restating the idea in your own words and citing the original source."
     ],
     [
         "Technical writing is writing that displays a high level of abstraction.",
@@ -3654,7 +3824,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "2"
+        "",
+        "2",
+        "False. Technical writing aims to be concrete, specific, and low in abstraction for clarity."
     ],
     [
         "Which volume of formal proposal is usually written by senior decision makers of the organization?",
@@ -3662,7 +3834,9 @@ export const data_tw_final = [
         "Executive summary",
         "Technical volume",
         "Both resources and cost volumes.",
-        "2"
+        "",
+        "2",
+        "Senior decision makers typically write the Executive Summary of a formal proposal."
     ],
     [
         "What audience are least information needed?",
@@ -3670,7 +3844,9 @@ export const data_tw_final = [
         "Average-level audience",
         "Expert-level audience",
         "All of them",
-        "3"
+        "",
+        "3",
+        "An expert-level audience already has deep background knowledge and requires the least introductory/basic information."
     ],
     [
         "The visuals in process of a mechanism should show a...........",
@@ -3678,7 +3854,9 @@ export const data_tw_final = [
         "movement through space",
         "movement through space and time",
         "None of them",
-        "3"
+        "",
+        "3",
+        "Process visuals should illustrate movement through both space and time to depict sequential steps."
     ],
     [
         "Avoid referencing graphics in the text of your report; the visual should speak for itself.",
@@ -3686,7 +3864,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "2"
+        "",
+        "2",
+        "False. Graphics and visuals must always be referenced and explained in the body text."
     ],
     [
         "A person could get in trouble for plagiarism only if the person intended to plagiarize.",
@@ -3694,7 +3874,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "2"
+        "",
+        "2",
+        "False. Unintentional plagiarism is still plagiarism and carries consequences."
     ],
     [
         "Which of the following requires proper citation?",
@@ -3702,7 +3884,9 @@ export const data_tw_final = [
         "When using information that is considered common knowledge or widely accessible (for example: most of the Earth's surface is water).",
         "None of them",
         "",
-        "3"
+        "",
+        "3",
+        "Common knowledge does not need citation, and Wikipedia is generally not a primary authoritative source to rely on directly (none of the listed options accurately state what requires citation)."
     ],
     [
         "Acid rain is environmental harmful precipitation that forms after the combustion of fossil fuels releases nitrogen and sulfur oxides into the atmosphere. In which part of process description this sentence can be found?",
@@ -3710,7 +3894,9 @@ export const data_tw_final = [
         "In the discussion",
         "In the conclusion",
         "None of them",
-        "1"
+        "",
+        "1",
+        "In a process description, the overall definition and context of the process (like acid rain) appear in the Introduction."
     ],
     [
         "Only one of the following cannot be applied to solicited proposals",
@@ -3718,7 +3904,9 @@ export const data_tw_final = [
         "Have less chance of being accepted.",
         "Lay out the proposed solution in details.",
         "Clarify exactly what your proposal covers",
-        "2"
+        "",
+        "2",
+        "Solicited proposals have a higher chance of acceptance than unsolicited ones because a need has already been identified and approved."
     ],
     [
         "Which of the following is the form of extension used in the following technical definition? Machine learning (ML) is the study of computer algorithms that can improve automatically through experience and by the use of data. The term machine learning was coined in 1959 by Arthur Samuel, an American IBMer and pioneer in the field of computer gaming and artificial intelligence.",
@@ -3726,7 +3914,9 @@ export const data_tw_final = [
         "Further definition",
         "Cause and effect",
         "Etymology",
-        "4"
+        "",
+        "4",
+        "Stating who coined the term and when (1959, Arthur Samuel) is etymology (origin/history of the term)."
     ],
     [
         "Visuals are referred to in the text after actually being used.",
@@ -3734,7 +3924,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "2"
+        "",
+        "2",
+        "False. Visuals should be introduced/referred to in the text before they actually appear."
     ],
     [
         "To define a term, it must be placed into a classification and then add.........",
@@ -3742,7 +3934,9 @@ export const data_tw_final = [
         "a differentiation",
         "a description",
         "None of them",
-        "2"
+        "",
+        "2",
+        "A formal technical definition places a term in a class and then adds a differentiation to distinguish it from other members of that class."
     ],
     [
         "Describe the mechanism's shape, color, material, finish, texture, and size; this takes place within the......... part in a description of mechanism.",
@@ -3750,7 +3944,9 @@ export const data_tw_final = [
         "Introduction",
         "Conclusion",
         "In the listing part",
-        "1"
+        "",
+        "1",
+        "Physical attributes such as shape, color, material, finish, texture, and size are described in the Discussion section of a mechanism description."
     ],
     [
         "Which of these must be avoided in a technical report?",
@@ -3758,7 +3954,9 @@ export const data_tw_final = [
         "Logical conclusion",
         "Objective evaluation",
         "Subjective evaluation",
-        "4"
+        "",
+        "4",
+        "Technical reports must remain objective; subjective evaluation must be avoided."
     ],
     [
         "I am copying my published own written \"original\" work \"without referencing it. Will it be considered as Plagiarism?",
@@ -3766,7 +3964,9 @@ export const data_tw_final = [
         "No",
         "May be",
         "",
-        "1"
+        "",
+        "1",
+        "Yes, reusing your own previously published work without citing it is self-plagiarism."
     ],
     [
         "Say you found two papers about the same research: Paper A is the original finding, Paper B is an analysis that references Paper A. You use a section of the analysis from Paper B. Which paper do you cite?",
@@ -3774,7 +3974,9 @@ export const data_tw_final = [
         "Paper B",
         "Both papers A & B",
         "None of them",
-        "2"
+        "",
+        "2",
+        "If you use the analysis specifically from Paper B, you must cite Paper B."
     ],
     [
         "Interaction between proposal writers and proposal evaluators should be strictly controlled.",
@@ -3782,7 +3984,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "1"
+        "",
+        "1",
+        "Interaction between proposal writers and evaluators is strictly controlled to ensure fairness and objectivity."
     ],
     [
         "Which volume of formal proposal describes the organizational structure and key players who will implement the proposal, if accepted?",
@@ -3790,7 +3994,9 @@ export const data_tw_final = [
         "Resource volume",
         "Technical volume.",
         "None of them",
-        "1"
+        "",
+        "1",
+        "The Management Volume outlines the organizational structure, management plan, and key personnel."
     ],
     [
         "Which of the following is right about image alteration?",
@@ -3798,7 +4004,9 @@ export const data_tw_final = [
         "To avoid any ethical questions when you are using altered images, always indicate to your reader that the images are altered",
         "The best way is to acknowledge in the reference section that an edited image is used within the technical report and then briefly describe the nature and purpose of the alternation",
         "All of them are right",
-        "4"
+        "",
+        "4",
+        "All three statements reflect ethical best practices for disclosing and documenting image alterations."
     ],
     [
         "Which of these must be avoided in technical writing?",
@@ -3806,7 +4014,9 @@ export const data_tw_final = [
         "Equations",
         "Punctuation",
         "Personal feelings",
-        "4"
+        "",
+        "4",
+        "Personal feelings introduce subjectivity and must be avoided in technical writing."
     ],
     [
         "Which of these are the largest requesters of proposals?",
@@ -3814,7 +4024,9 @@ export const data_tw_final = [
         "Governments",
         "Small Companies",
         "None of them",
-        "2"
+        "",
+        "2",
+        "Governments are the single largest requesters of formal proposals (RFPs)."
     ],
     [
         "Boiler, evaporator, and condensation can be the parts of a mechanism description.",
@@ -3822,7 +4034,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "1"
+        "",
+        "1",
+        "Yes, functional components like a boiler, evaporator, and condenser can be organized as parts of a mechanism description."
     ],
     [
         "Technical writers must substitute speculation for facts.",
@@ -3830,7 +4044,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "2"
+        "",
+        "2",
+        "False. Technical writers must rely on verifiable facts, never speculation."
     ],
     [
         "A good technical writer should provide different information to different audience.",
@@ -3838,7 +4054,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "1"
+        "",
+        "1",
+        "Adapting the level of detail and tone to fit different audiences is a hallmark of good technical writing."
     ],
     [
         "Creative writing is a/an form of writing.",
@@ -3846,7 +4064,9 @@ export const data_tw_final = [
         "subjective",
         "logical",
         "None of them",
-        "2"
+        "",
+        "2",
+        "Creative writing is subjective because it centers on personal emotions and perspectives."
     ],
     [
         "A steel factory asked a lighting firm for a proposal to illuminate a manufacturing area. This represents",
@@ -3854,7 +4074,9 @@ export const data_tw_final = [
         "Solicited proposal",
         "Formal proposal",
         "None of them",
-        "2"
+        "",
+        "2",
+        "Because the steel factory explicitly requested a proposal from the lighting firm, it is a solicited proposal."
     ],
     [
         "In technical reports, visuals include pictures, graphs, charts, diagrams, illustrations, and tables.",
@@ -3862,7 +4084,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "1"
+        "",
+        "1",
+        "Visuals in technical reports encompass pictures, graphs, charts, diagrams, illustrations, and tables."
     ],
     [
         "Only one of the following statements is true information about technical documents..........",
@@ -3870,7 +4094,9 @@ export const data_tw_final = [
         "Technical documents use numerical data to precisely describe quantity and direction.",
         "Technical documents rely heavily on symbols and equations.",
         "None of them",
-        "2"
+        "",
+        "2",
+        "Technical documents rely on numerical data to precisely quantify values and directions (rather than speculations)."
     ],
     [
         "In informal proposals, information, such as RFP numbers, corporate trademarks, and designs should be included in the",
@@ -3878,7 +4104,9 @@ export const data_tw_final = [
         "Title page",
         "Appendix",
         "None of them",
-        "2"
+        "",
+        "2",
+        "RFP numbers, trademarks, and design identifiers appear on the Title Page of a proposal."
     ],
     [
         "Process descriptions are similar to mechanism descriptions in......, but they differ in...",
@@ -3886,7 +4114,9 @@ export const data_tw_final = [
         "organizational structure, content",
         "visuals, organizational structure",
         "None of them",
-        "2"
+        "",
+        "2",
+        "Process descriptions and mechanism descriptions share a similar organizational structure (intro, discussion, conclusion) but differ in content (events/steps vs. physical attributes/parts)."
     ],
     [
         "It is foolish to attempt to achieve expert-level precision with an uninformed audience.",
@@ -3894,7 +4124,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "1"
+        "",
+        "1",
+        "Trying to use overly technical expert-level precision with an uninformed audience hinders comprehension."
     ],
     [
         "Do you need to reference graphics charts and figures?",
@@ -3902,7 +4134,9 @@ export const data_tw_final = [
         "No.",
         "Maybe.",
         "",
-        "1"
+        "",
+        "1",
+        "Yes, graphics, charts, and figures adapted or taken from sources must be properly referenced."
     ],
     [
         "Dalia wants to use some facts and figures from her psychology lecture notes in her essay. The lecturer did not provide the source of the information. She should",
@@ -3910,7 +4144,9 @@ export const data_tw_final = [
         "Include the information without citing it.",
         "Try to find the same information elsewhere and cite that source.",
         "None of them",
-        "3"
+        "",
+        "3",
+        "When lecture notes lack an original source, the best practice is to locate the original published source and cite it."
     ],
     [
         "In some cases, formal proposals are presented as technical presentations and briefings, or they may be submitted electronically.",
@@ -3918,7 +4154,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "1"
+        "",
+        "1",
+        "Formal proposals are sometimes delivered electronically or accompanied by oral technical presentations/briefings."
     ],
     [
         "The purpose of an executive summary is to",
@@ -3926,7 +4164,9 @@ export const data_tw_final = [
         "secure funding",
         "present an overview of a longer report for people who may not have time to read the entire document",
         "show the main sections of a report.",
-        "3"
+        "",
+        "3",
+        "An executive summary gives busy readers a concise overview of the key points of a longer report."
     ],
     [
         "Listing mechanism's parts spatially is to order the parts in terms of how the parts function with one another.",
@@ -3934,7 +4174,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "2"
+        "",
+        "2",
+        "False. Spatial order arranges parts by physical location (e.g., top to bottom), not by functional sequence."
     ],
     [
         "Which of the following statements is most accurate?",
@@ -3942,7 +4184,9 @@ export const data_tw_final = [
         "Proposals are always solicited.",
         "Proposals are informative documents used to share problems, identify emerging issues, and categorize available resources for resolution.",
         "Proposals are developed for external audiences only.",
-        "1"
+        "",
+        "1",
+        "Proposals are fundamentally persuasive documents aimed at solving problems, providing services, or selling products."
     ],
     [
         "Which of the following is not a parameter of a technical report?",
@@ -3950,7 +4194,9 @@ export const data_tw_final = [
         "Quality of additional information acquired",
         "Ability to arrive at a subjective evaluation",
         "Ability to provide worthwhile recommendations",
-        "3"
+        "",
+        "3",
+        "A technical report strives for objective evaluation; subjective evaluation is not a parameter of a good technical report."
     ],
     [
         "While giving a definition to a technical term, we use exemplification",
@@ -3958,7 +4204,9 @@ export const data_tw_final = [
         "When we need to list the steps of a procedure.",
         "When we need to give real or analogous examples.",
         "If you are writing for the average reader.",
-        "3"
+        "",
+        "3",
+        "Exemplification extends a technical definition by providing real or analogous examples."
     ],
     [
         "Flowchart algorithm is a perfect example of a conceptual process description.",
@@ -3966,7 +4214,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "1"
+        "",
+        "1",
+        "A flowchart algorithm illustrates logical steps without a physical device, making it a classic conceptual process description."
     ],
     [
         "Technical reports may be required for legal reasons.",
@@ -3974,7 +4224,9 @@ export const data_tw_final = [
         "False",
         "",
         "",
-        "1"
+        "",
+        "1",
+        "Technical reports often serve as official documentation that may be required for legal or compliance reasons."
     ],
     [
         "In..., the physical attributes of an object are described, while in..., an event is examined over time.",
@@ -3982,7 +4234,9 @@ export const data_tw_final = [
         "process description, mechanism description",
         "mechanism description, block description",
         "None of Them",
-        "1"
+        "",
+        "1",
+        "A mechanism description focuses on physical attributes of an object, whereas a process description examines an event over time."
     ],
     [
         "Mika writes the following in her project proposal: This project will employ the methodology developed at the Institute of Marine Chemistry [9] to test a fully-immersed sample of mild steel in-situ. Is the citation necessary?",
@@ -3990,7 +4244,9 @@ export const data_tw_final = [
         "No",
         "May be.",
         "",
-        "1"
+        "",
+        "1",
+        "Yes, citing the specific methodology developed by the Institute of Marine Chemistry is necessary to credit the source."
     ],
     [
         "A qualifier is used to add further information to technical definitions when.....",
@@ -3998,7 +4254,9 @@ export const data_tw_final = [
         "describing the overall function or purpose",
         "narrowing the meaning of the term to just one possibility within the class.",
         "None of them",
-        "3"
+        "",
+        "3",
+        "A qualifier narrows the meaning of a term to a single specific possibility within its general class."
     ],
     [
         "Which of the following is the form of extension used in the following technical definition? A capacitor is a circuit component that stores electrical energy in an electric field. The capacitor was originally known as a condenser or condensator. This name and its cognates are still widely used in many languages, but rarely in English, one notable exception being condenser microphones, also called capacitor microphones.",
@@ -4006,7 +4264,9 @@ export const data_tw_final = [
         "Process",
         "Cause and effect",
         "Etymology",
-        "4"
+        "",
+        "4",
+        "Explaining the original name ('condenser' / 'condensator') and its linguistic history is etymology."
     ],
     [
         "Which of the following is the form of extension used in the following technical definition? A mechanical fastener is a device that is used to mechanically join (or fasten) two or more objects together. There are many different types of mechanical fasteners, but, in general, fasteners can be divided into two main categories; non-permanent and permanent fasteners.",
@@ -4014,7 +4274,9 @@ export const data_tw_final = [
         "Process",
         "Cause and effect",
         "Comparison and contrast",
-        "1"
+        "",
+        "1",
+        "Dividing mechanical fasteners into two categories (non-permanent and permanent) is classification."
     ],
     [
         "Which of the following is the form of extension used in the following technical definition? A mobile phone is a portable telephone that can make and receive calls over a radio frequency link while the user is moving within a telephone service area. The radio frequency link establishes a connection to the switching systems of mobile phone operator, which provides access to the public switched telephone network (PSTN)",
@@ -4022,7 +4284,9 @@ export const data_tw_final = [
         "Process",
         "Cause and effect",
         "Etymology",
-        "2"
+        "",
+        "2",
+        "Describing how the radio frequency link connects to switching systems to grant PSTN access explains a process."
     ],
     [
         "Are direct quotations the only thing you need to reference?",
@@ -4030,7 +4294,9 @@ export const data_tw_final = [
         "No.",
         "Maybe.",
         "",
-        "2"
+        "",
+        "2",
+        "No—paraphrases, summaries, data, ideas, and visuals from other sources also require citations, not just direct quotes."
     ]
 ];
 

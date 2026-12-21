@@ -1,9 +1,9 @@
-import { data_tw_mid, data_math_mid, data_stat_mid, data_tw_final } from './data.js';
+import { data_tw_mid, data_math_mid, data_stat_mid, data_tw_final, data_tw_g1, data_tw_g2 } from './data.js';
 //tech writing
 const tech_mid24 = data_tw_mid.slice(0,61);
 const tech_mid23 = data_tw_mid.slice(60,121);
 const tech_mid21 = data_tw_mid.slice(120,181);
-const tech       = [tech_mid24, tech_mid23, tech_mid21, data_tw_final];
+const tech       = [tech_mid24, tech_mid23, tech_mid21, data_tw_final, data_tw_g1, data_tw_g2];
 
 //math1
 const math_mid21 = data_math_mid.slice(0,30);

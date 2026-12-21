@@ -40,8 +40,8 @@ if(sessionStorage.getItem('matt') == 'Math 1'){
 
 }else if(sessionStorage.getItem('matt') == 'Tech writing'){
   const haeders = ["Mid prep", "Final prep"];
-  contents = ["Mid 2024", "Mid 2023", "Mid 2021", "Final 2023&2024"];
-  const counts = [3,1];
+  contents = ["Mid 2024", "Mid 2023", "Mid 2021", "Final 2023&2024", "gemeni generated final(I)", "gemeni generated final(II)"];
+  const counts = [3,3];
   document.querySelector("#container").innerHTML = generateFolders(haeders, contents, counts);
 
 }else if(sessionStorage.getItem('matt') == 'Mechanics 1'){
